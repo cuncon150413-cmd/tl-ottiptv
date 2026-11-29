@@ -324,11 +324,11 @@ thvl thieu nhi hd
 https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c7-amgplt0985/playlist.m3u8
 thvl chuyen de hd
 https://amg30823-amg30823c8-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c8-amgplt0985/playlist.m3u8
-vtvgo event 3 hd
+vtvgo event 1 hd
 https://sgai-us.vimai.io/v1/media/6c95112c-d94f-4d9b-bab5-f6bbad538f84/1080p.m3u8
-vtvgo event 3 720p
+vtvgo event 1 720p
 https://sgai-us.vimai.io/v1/media/6c95112c-d94f-4d9b-bab5-f6bbad538f84/720p.m3u8
-vtvgo event 3 480p
+vtvgo event 1 480p
 https://sgai-us.vimai.io/v1/media/6c95112c-d94f-4d9b-bab5-f6bbad538f84/480p.m3u8
 
 fm khac
@@ -2514,6 +2514,9 @@ https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist_b584000.m3u8
 vtv2 576p
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
 http://125hvt.ddns.net:21585/vtv2/tracks-v1a1/mono.m3u8
+vtv3 576p
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+http://125hvt.ddns.net:21585/vtv3/tracks-v1a1/mono.m3u8
 vtv6 576p
 http://125hvt.ddns.net:21585/vtv6/playlist.m3u8
 http://125hvt.ddns.net:21585/vtv6/tracks-v1a1/mono.m3u8
@@ -2534,6 +2537,9 @@ live247.freem3u.xyz:21585
 vtv2 576p
 http://live247.freem3u.xyz:21585/vtv2/playlist.m3u8
 http://live247.freem3u.xyz:21585/vtv2/tracks-v1a1/mono.m3u8
+vtv3 576p
+http://live247.freem3u.xyz:21585/vtv3/playlist.m3u8
+http://live247.freem3u.xyz:21585/vtv3/tracks-v1a1/mono.m3u8
 vtv6 576p
 http://live247.freem3u.xyz:21585/vtv6/playlist.m3u8
 http://live247.freem3u.xyz:21585/vtv6/tracks-v1a1/mono.m3u8
@@ -6709,17 +6715,17 @@ https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/aut
 vtvgo thieu nhi 480p
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-thieu-nhi/480p/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-thieu-nhi/480p/index.m3u8
-vtvgo event 3 hd
+vtvgo event 1 hd
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/master.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/source/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/1080p/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-hoat-hinh/master.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-hoat-hinh/source/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-hoat-hinh/1080p/index.m3u8
-vtvgo event 3 720p
+vtvgo event 1 720p
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/720p/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-hoat-hinh/720p/index.m3u8
-vtvgo event 3 480p
+vtvgo event 1 480p
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/480p/index.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-hoat-hinh/480p/index.m3u8
 vtvgo vui ve hd
@@ -6786,12 +6792,12 @@ vtvgo thieu nhi 720p
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-thieu-nhi/720p/index.m3u8
 vtvgo thieu nhi 480p
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-thieu-nhi/480p/index.m3u8
-vtvgo event 3 hd
+vtvgo event 1 hd
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-hoat-hinh/master.m3u8
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-hoat-hinh/1080p/index.m3u8
-vtvgo event 3 720p
+vtvgo event 1 720p
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-hoat-hinh/720p/index.m3u8
-vtvgo event 3 480p
+vtvgo event 1 480p
 https://fast-origin-stg.next.vtvdigital.vn/playout/channels/auto-hoat-hinh/480p/index.m3u8
 vtvgo vui ve hd
 https://fast-origin-stg.next.vtvdigital.vn/playout/releases/go-20261013/channels/auto-vui-ve/master.m3u8
@@ -7068,15 +7074,15 @@ ltv lai chau 480p
 https://ott4.nethubtv.vn/live/laichautv/chunklist_1.m3u8
 ltv lai chau 360p
 https://ott4.nethubtv.vn/live/laichautv/chunklist_0.m3u8
-ktv khanh hoa 720p
-https://ott4.nethubtv.vn/live/khanhhoatv/playlist.m3u8
-https://ott4.nethubtv.vn/live/khanhhoatv/chunklist_2.m3u8
 ktv khanh hoa 480p
+https://ott4.nethubtv.vn/live/khanhhoatv/playlist.m3u8
 https://ott4.nethubtv.vn/live/khanhhoatv/chunklist_1.m3u8
 ktv khanh hoa 360p
 https://ott4.nethubtv.vn/live/khanhhoatv/chunklist_0.m3u8
-crtv cao bang 480p
+crtv cao bang 720p
 https://ott4.nethubtv.vn/live/caobangtv/playlist.m3u8
+https://ott4.nethubtv.vn/live/caobangtv/chunklist_2.m3u8
+crtv cao bang 480p
 https://ott4.nethubtv.vn/live/caobangtv/chunklist_1.m3u8
 crtv cao bang 360p
 https://ott4.nethubtv.vn/live/caobangtv/chunklist_0.m3u8
@@ -7295,15 +7301,15 @@ ltv lai chau 480p
 https://l60ce8firhs9c.cmccdn.net/live/laichautv/chunklist_1.m3u8
 ltv lai chau 360p
 https://l60ce8firhs9c.cmccdn.net/live/laichautv/chunklist_0.m3u8
-ktv khanh hoa 720p
-https://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/playlist.m3u8
-https://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/chunklist_2.m3u8
 ktv khanh hoa 480p
+https://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/playlist.m3u8
 https://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/chunklist_1.m3u8
 ktv khanh hoa 360p
 https://l60ce8firhs9c.cmccdn.net/live/khanhhoatv/chunklist_0.m3u8
-crtv cao bang 480p
+crtv cao bang 720p
 https://l60ce8firhs9c.cmccdn.net/live/caobangtv/playlist.m3u8
+https://l60ce8firhs9c.cmccdn.net/live/caobangtv/chunklist_2.m3u8
+crtv cao bang 480p
 https://l60ce8firhs9c.cmccdn.net/live/caobangtv/chunklist_1.m3u8
 crtv cao bang 360p
 https://l60ce8firhs9c.cmccdn.net/live/caobangtv/chunklist_0.m3u8
@@ -7435,15 +7441,15 @@ ltv lai chau 480p
 https://cmcdp1.vtvdigital.vn/live/laichautv/chunklist_1.m3u8
 ltv lai chau 360p
 https://cmcdp1.vtvdigital.vn/live/laichautv/chunklist_0.m3u8
-ktv khanh hoa 720p
-https://cmcdp1.vtvdigital.vn/live/khanhhoatv/playlist.m3u8
-https://cmcdp1.vtvdigital.vn/live/khanhhoatv/chunklist_2.m3u8
 ktv khanh hoa 480p
+https://cmcdp1.vtvdigital.vn/live/khanhhoatv/playlist.m3u8
 https://cmcdp1.vtvdigital.vn/live/khanhhoatv/chunklist_1.m3u8
 ktv khanh hoa 360p
 https://cmcdp1.vtvdigital.vn/live/khanhhoatv/chunklist_0.m3u8
-crtv cao bang 480p
+crtv cao bang 720p
 https://cmcdp1.vtvdigital.vn/live/caobangtv/playlist.m3u8
+https://cmcdp1.vtvdigital.vn/live/caobangtv/chunklist_2.m3u8
+crtv cao bang 480p
 https://cmcdp1.vtvdigital.vn/live/caobangtv/chunklist_1.m3u8
 crtv cao bang 360p
 https://cmcdp1.vtvdigital.vn/live/caobangtv/chunklist_0.m3u8
