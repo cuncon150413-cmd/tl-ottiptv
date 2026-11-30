@@ -839,8 +839,6 @@ giong ca de doi hd
 http://dvrfl05.bozztv.com/vch_vchannel15/index.m3u8
  720p
 http://dvrfl05.bozztv.com/vch_vchannel17/index.m3u8
-on vie dramas 720p
-http://dvrfl05.bozztv.com/vch_vchannel18/index.m3u8
 
 stream1.freetv.fun
 dnnrtv2 dong nai 720p
@@ -947,6 +945,18 @@ ttv thanh hoa 480p
 https://d1.dhcn.vn/hls/bth_th/480p/index.m3u8
 thanh hoa radio
 https://d4.dhcn.vn/hls/bth_pt/audio/index.m3u8
+
+tructuyen.baoquangtri.vn:5443
+qttv 720p
+https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8
+radio
+https://tructuyen.baoquangtri.vn:5443/WebRTCAppEE/streams/9GwZb90MRel72veq246724788395010.m3u8
+
+14.241.125.9:5443
+qttv 720p
+https://14.241.125.9:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8
+radio
+https://14.241.125.9:5443/WebRTCAppEE/streams/9GwZb90MRel72veq246724788395010.m3u8
 
 trtlive.f77de468.cdnviet.com
 hue radio
