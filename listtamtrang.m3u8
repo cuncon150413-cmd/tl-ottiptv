@@ -38,44 +38,42 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv720p-h264/index.
 #EXTINF:-1 tvg-id="vietnamtoday" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Vietnam_Today_Logo.png" group-title="Thiết Yếu",VietNam Today
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws/vntd_paid/live/vntd_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="antv" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/741464-anninh.png" group-title="Thiết Yếu",ANTV An Ninh CAND
-https://cdnet-cdn-01.onsports.vn/mean/ANNINHTV/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/mean/ANNINHTV/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="qpvn" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/4e/QPVN_2013.png/revision/latest?cb=20220121034022&path-prefix=vi" group-title="Thiết Yếu",QPVN Quốc Phòng
 https://qpvn.vn/live/qpvn/720p.m3u8
 
 #EXTINF:-1 tvg-id="onviegiaitri" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/32/ON_Vie_Gi%E1%BA%A3i_tr%C3%AD.png/revision/latest?cb=20240817111510&path-prefix=vi" group-title="VTVCab",ON Vie Giải Trí
-http://dvrfl05.bozztv.com/vch_vchannel18/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/GIAITRI_TV_HD/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onphimviet" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/41/ON_Phim_Vi%E1%BB%87t_08-09-2021.png/revision/latest?cb=20230606020123&path-prefix=vi" group-title="VTVCab",ON Phim Việt
-https://live.tvon.vn/g4/vtvcab2/video_hd/playlist.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/PHIM_VIET/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onmovies" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/19/ON_Movies_logo.png/revision/latest/scale-to-width-down/1200?cb=20221211044023&path-prefix=vi" group-title="VTVCab",ON Movies
-https://live.tvon.vn/s3/hls/vtvcab4/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/VAN_HOA/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onechannel" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/69/ON_E_Channel_08-04-2023.png/revision/latest/scale-to-width-down/1200?cb=20231122022922&path-prefix=vi" group-title="VTVCab",ON E Channel
-https://live.tvon.vn/s3/hls/vtvcab5/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/E_CHANNEL/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
-https://live.tvon.vn/s3/hls/vtvcab7/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/D_DRAMAS_HD/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="ono2tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbtB_O2Bsd0C0E81kcXkgmoFpTKLMGs1DD0Q&s" group-title="VTVCab",ON O2TV
-https://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/O2_TV/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/O2_TV/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onbibi" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a5/ON_BiBi.png/revision/latest?cb=20221211044448&path-prefix=vi" group-title="VTVCab",ON BIBI
-https://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/BIBI/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/BIBI/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="oninfotv" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/cd/ON_Info_TV.png/revision/latest?cb=20230228111228&path-prefix=vi" group-title="VTVCab",ON Info TV
-https://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/INFO_TV/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/INFO_TV/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="oncine" tvg-logo="https://static.wikia.nocookie.net/logos/images/0/0b/ON_Cine_logo_08-09-2021.png/revision/latest?cb=20211025031108&path-prefix=vi" group-title="VTVCab",ON Cine
-https://live.tvon.vn/s3/hls/vtvcab10/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/FILM_TV/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onstyletv" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/dd/ON_Style_TV_logo_ident_2023.png/revision/latest/scale-to-width-down/200?cb=20230331132039&path-prefix=vi" group-title="VTVCab",ON Style TV
-https://live.tvon.vn/s3/hls/vtvcab12/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/STYLE_TV_HD/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onhomeshopping" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/ac/ON_Home_Shopping.png/revision/latest/scale-to-width-down/1000?cb=20240806013646&path-prefix=vi" group-title="VTVCab",ON Home Shopping
 https://livesct.vtvprime.vn/mean/VTVCAB13/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onmusic" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/63/ON_Music_-_Copyright_by_VTVcab_logo.png/revision/latest/scale-to-width-down/200?cb=20221207120816&path-prefix=vi" group-title="VTVCab",ON Music
-https://live.tvon.vn/s3/hls/vtvcab15/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/M_CHANNEL/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="ontrending" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f0/ON_Trending_TV.png/revision/latest/scale-to-width-down/200?cb=20250401154338&path-prefix=vi" group-title="VTVCab",ON Trending TV
-https://live.tvon.vn/s3/hls/vtvcab17/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/YEAH1_TV/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onvfamily" tvg-logo="https://static.wikia.nocookie.net/logos/images/5/55/ON_VFamily_logo_15-05-2023.png/revision/latest/scale-to-width-down/200?cb=20231223142641&path-prefix=vi" group-title="VTVCab",ON VFamily
-https://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/VFAMILY/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/VFAMILY/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onkids" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/be/ON_Kids_logo.png/revision/latest?cb=20221221112957&path-prefix=vi" group-title="VTVCab",ON kids
-https://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/BIBI_PLUS_clear/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/BIBI_PLUS_clear/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onlife" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/37/ON_Life.png/revision/latest/scale-to-width-down/1200?cb=20221211044714&path-prefix=vi" group-title="VTVCab",ON Life
-https://live.tvon.vn/s4/hls/vtvcab22/index.m3u8
-#EXTINF:-1 tvg-id="ongolf" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/fd/ON_Golf_2022.png/revision/latest/scale-to-width-down/1000?cb=20230118075014&path-prefix=vi" group-title="VTVCab",ON Golf
-https://live.tvon.vn/s4/hls/vtvcab23/index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/LIFE_TV/sc-gaFEAQ/v2_index.m3u8
 
 #EXTINF:-1 tvg-id="sctv2" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/64/SCTV2.png/revision/latest?cb=20201119114104&path-prefix=vi" group-title="SCTV",SCTV2
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/playlist_720p.m3u8
@@ -166,9 +164,9 @@ https://1011154949.vnns.net/htvc/daklak.720p.adm.tms/chunks.m3u8
 #EXTINF:-1 tvg-id="dienbien" tvg-logo="https://static.wikia.nocookie.net/logos/images/8/80/%C4%90TV_logo_2019.png/revision/latest?cb=20220225073050&path-prefix=vi" group-title="Địa Phương",ĐTV Điện Biên
 https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/dienbientv-720p.m3u8
 #EXTINF:-1 tvg-id="dongnai1" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/%C4%90NNRTV1.png/revision/latest/scale-to-width-down/1508?cb=20250902053416&path-prefix=vi" group-title="Địa Phương",ĐNNRTV1 Đồng Nai
-https://qtv.vncdn.vn/dongnai/tv1live-transmux.m3u8
+https://cdn-hls.mediatech.vn/hls/raventiger-1578/dongnai/tv1live/source.m3u8
 #EXTINF:-1 tvg-id="dongnai2" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/34/%C4%90NNRTV2.png/revision/latest/scale-to-width-down/1000?cb=20250902053524&path-prefix=vi" group-title="Địa Phương",ĐNNRTV2 Đồng Nai
-https://qtv.vncdn.vn/dongnai/tv2live-transmux.m3u8
+https://cdn-hls.mediatech.vn/hls/raventiger-1578/dongnai/tv2live/source.m3u8
 #EXTINF:-1 tvg-id="dongnai3" tvg-logo="https://static.wikia.nocookie.net/logos/images/0/06/%C4%90NNRTV3.png/revision/latest/scale-to-width-down/1000?cb=20250902053453&path-prefix=vi" group-title="Địa Phương",ĐNNRTV3 Đồng Nai
 https://dethich.pw/dongnai3/index.m3u8
 #EXTINF:-1 tvg-id="dongthap1" tvg-logo="https://static.wikia.nocookie.net/logos/images/2/2e/TH%C4%90T1_31-07-2023.png/revision/latest/scale-to-width-down/1200?cb=20250729103122&path-prefix=vi" group-title="Địa Phương",THĐT1 Đồng Tháp
@@ -228,6 +226,6 @@ https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u
 #EXTINF:-1 tvg-id="thainguyen" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/11/TN_logo_2025.png/revision/latest?cb=20250707111207&path-prefix=vi" group-title="Địa Phương",TN Thái Nguyên
 https://liveh34.vtvprime.vn/hls/THAINGUYENTV/02.m3u8
 #EXTINF:-1 tvg-id="thanhhoa" tvg-logo="https://static.wikia.nocookie.net/logos/images/5/56/TTV_Thanh_H%C3%B3a.png/revision/latest?cb=20180718183027&path-prefix=vi" group-title="Địa Phương",TTV Thanh Hóa
-http://123.31.36.68/live.m3u8?c=vstv208&q=high&type=tv&location=NA&pkg=pkg11.hni
+https://github.com/cuncon150413-cmd/tl-ottiptv/raw/refs/heads/main/baotrikenhtruyenhinhtl.mp4
 #EXTINF:-1 tvg-id="tuyenquang" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/66/TTV_Tuy%C3%AAn_Quang.png/revision/latest?cb=20220731123650&path-prefix=vi" group-title="Địa Phương",TTV Tuyên Quang
-https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/TUYENQUANG/tc-p720/index.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
