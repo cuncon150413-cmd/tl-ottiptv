@@ -1023,6 +1023,17 @@ thdt radio
 https://118.69.83.22/THDTR/thdtradio/chunklist_w1754694215.m3u8
 https://118.69.83.22/THDTR/thdtradio/playlist.m3u8
 
+tldigital-babikieumypt-22th2.duckdns.org
+thdt1 720p
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist_w281265982.m3u8
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/playlist.m3u8
+thdt2 qhd 960x540
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT2/thdttv2/playlist.m3u8
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT2/thdttv2/chunklist_w1481168679.m3u8
+thdt radio
+https://tldigital-babikieumypt-22th2.duckdns.org/THDTR/thdtradio/chunklist_w1754694215.m3u8
+https://tldigital-babikieumypt-22th2.duckdns.org/THDTR/thdtradio/playlist.m3u8
+
 live.canthotv.vn
 can tho 1 hd
 https://live.canthotv.vn/live/tv/chunklist_w9439.m3u8
@@ -1030,6 +1041,14 @@ can tho 2 hd
 https://live.canthotv.vn/cs2/live.stream/chunklist_w4575.m3u8
 can tho 3 hd
 https://live.canthotv.vn/cs3/tv/chunklist_w6262.m3u8
+
+115.75.187.162
+can tho 1 hd
+https://115.75.187.162/live/tv/chunklist_w9439.m3u8
+can tho 2 hd
+https://115.75.187.162/cs2/live.stream/chunklist_w4575.m3u8
+can tho 3 hd
+https://115.75.187.162/cs3/tv/chunklist_w6262.m3u8
 
 s1.canthotv.vn
 can tho 1 hd
@@ -1046,6 +1065,14 @@ can tho 2 hd
 https://tv.canthotv.vn/cs2/live.stream/chunklist_w4575.m3u8
 can tho 3 hd
 https://tv.canthotv.vn/cs3/tv/chunklist_w6262.m3u8
+
+tv.canthotv.vn
+can tho 1 hd
+https://113.161.210.169/live/tv/chunklist_w9439.m3u8
+can tho 2 hd
+https://113.161.210.169/cs2/live.stream/chunklist_w4575.m3u8
+can tho 3 hd
+https://113.161.210.169/cs3/tv/chunklist_w6262.m3u8
 
 s1.canthotv.vn:8443
 can tho 1 hd
@@ -1066,6 +1093,26 @@ can tho 3 720p
 https://s1.canthotv.vn:8443/abr/ct3/v1/playlist.m3u8
 can tho 3 480p
 https://s1.canthotv.vn:8443/abr/ct3/v2/playlist.m3u8
+
+s1.canthotv.vn:8443
+can tho 1 hd
+https://115.75.187.162:8443/abr/ct1/v0/playlist.m3u8
+can tho 1 720p
+https://115.75.187.162:8443/abr/ct1/v1/playlist.m3u8
+can tho 1 480p
+https://115.75.187.162:8443/abr/ct1/v2/playlist.m3u8
+can tho 2 hd
+https://115.75.187.162:8443/abr/ct2/v0/playlist.m3u8
+can tho 2 720p
+https://115.75.187.162:8443/abr/ct2/v1/playlist.m3u8
+can tho 2 480p
+https://115.75.187.162:8443/abr/ct2/v2/playlist.m3u8
+can tho 3 hd
+https://115.75.187.162:8443/abr/ct3/v0/playlist.m3u8
+can tho 3 720p
+https://115.75.187.162:8443/abr/ct3/v1/playlist.m3u8
+can tho 3 480p
+https://115.75.187.162:8443/abr/ct3/v2/playlist.m3u8
 
 210.245.94.137:1935
 lang son radio
@@ -2727,25 +2774,6 @@ https://live.tvon.vn/s4/hls/vtvcab22/index.m3u8
 on golf 720p
 https://live.tvon.vn/s4/hls/vtvcab23/index.m3u8
 
-171.238.180.25:18080
-on bibi hd
-http://171.238.180.25:18080/263.m3u8
-http://171.238.180.25:18080/263.m3u8?AdaptiveType=HLS
-http://171.238.180.25:18080/263_2.m3u8?AdaptiveType=HLS
-on bibi 720p
-http://171.238.180.25:18080/263_1.m3u8?AdaptiveType=HLS
-on bibi 480p
-http://171.238.180.25:18080/263_0.m3u8?AdaptiveType=HLS
-tv360 hd
-http://171.238.180.25:18080/499.m3u8
-http://171.238.180.25:18080/499.m3u8?AdaptiveType=HLS
-http://171.238.180.25:18080/499_2.m3u8?AdaptiveType=HLS
-tv360 720p
-http://171.238.180.25:18080/499_1.m3u8?AdaptiveType=HLS
-tv360 480p
-http://171.238.180.25:18080/499_0.m3u8?AdaptiveType=HLS
-
-
 live.org.sctvonline.vn
 qpvn hd
 https://live.org.sctvonline.vn/qoVocsfPs5/quocphongvn/master.m3u8
@@ -2957,6 +2985,42 @@ on vie giai tri hd
 https://dethich.pw/vtvcab1/index.m3u8
 on vie dramas hd
 https://dethich.pw/vtvcab19/index.m3u8
+
+171.238.180.25:18080
+on bibi hd
+http://171.238.180.25:18080/263.m3u8
+http://171.238.180.25:18080/263.m3u8?AdaptiveType=HLS
+http://171.238.180.25:18080/263_2.m3u8?AdaptiveType=HLS
+on bibi 720p
+http://171.238.180.25:18080/263_1.m3u8?AdaptiveType=HLS
+on bibi 480p
+http://171.238.180.25:18080/263_0.m3u8?AdaptiveType=HLS
+tv360 hd
+http://171.238.180.25:18080/499.m3u8
+http://171.238.180.25:18080/499.m3u8?AdaptiveType=HLS
+http://171.238.180.25:18080/499_2.m3u8?AdaptiveType=HLS
+tv360 720p
+http://171.238.180.25:18080/499_1.m3u8?AdaptiveType=HLS
+tv360 480p
+http://171.238.180.25:18080/499_0.m3u8?AdaptiveType=HLS
+
+171.238.180.25:18080
+on bibi hd
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263_2.m3u8?AdaptiveType=HLS
+on bibi 720p
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263_1.m3u8?AdaptiveType=HLS
+on bibi 480p
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263_0.m3u8?AdaptiveType=HLS
+tv360 hd
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/499.m3u8
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/499.m3u8?AdaptiveType=HLS
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/499_2.m3u8?AdaptiveType=HLS
+tv360 720p
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/499_1.m3u8?AdaptiveType=HLS
+tv360 480p
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/499_0.m3u8?AdaptiveType=HLS
 
 livestream-evg7.tv360.vn
 tv360 live stream 1 hd
