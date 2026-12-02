@@ -2727,6 +2727,25 @@ https://live.tvon.vn/s4/hls/vtvcab22/index.m3u8
 on golf 720p
 https://live.tvon.vn/s4/hls/vtvcab23/index.m3u8
 
+171.238.180.25:18080
+on bibi hd
+http://171.238.180.25:18080/263.m3u8
+http://171.238.180.25:18080/263.m3u8?AdaptiveType=HLS
+http://171.238.180.25:18080/263_2.m3u8?AdaptiveType=HLS
+on bibi 720p
+http://171.238.180.25:18080/263_1.m3u8?AdaptiveType=HLS
+on bibi 480p
+http://171.238.180.25:18080/263_0.m3u8?AdaptiveType=HLS
+tv360 hd
+http://171.238.180.25:18080/499.m3u8
+http://171.238.180.25:18080/499.m3u8?AdaptiveType=HLS
+http://171.238.180.25:18080/499_2.m3u8?AdaptiveType=HLS
+tv360 720p
+http://171.238.180.25:18080/499_1.m3u8?AdaptiveType=HLS
+tv360 480p
+http://171.238.180.25:18080/499_0.m3u8?AdaptiveType=HLS
+
+
 live.org.sctvonline.vn
 qpvn hd
 https://live.org.sctvonline.vn/qoVocsfPs5/quocphongvn/master.m3u8
@@ -3602,6 +3621,21 @@ vietnamtoday 480p
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vietnamtoday__vtv480p-h264/index.m3u8
 vietnamtoday 360p
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vietnamtoday__vtv360p-h264/index.m3u8
+
+vtvgolive-failover.vtvdigital.vn
+vtv1 hd
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv1080p-h264/index.m3u8
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1/index.m3u8
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1/master.m3u8
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1/premium/master.m3u8
+vtv1 720p
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv720p-h264/index.m3u8
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1/free/master.m3u8
+vtv1 480p
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m3u8
+vtv1 360p
+https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv360p-h264/index.m3u8
+
 
 vtvgolive-sctvdrm.vtvdigital.vn
 vtv1 hd
