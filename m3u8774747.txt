@@ -10727,9 +10727,9 @@ http://antm.dynu.net:14285/rtp/232.84.3.50:11752
 mytv 1 576p
 http://antm.dynu.net:14285/rtp/232.84.1.123:10320
 mytv promo 1 hd
-http://antm.dynu.net:14285/rtp/232.84.3.195:11092
-mytv promo 2 hd
 http://antm.dynu.net:14285/rtp/232.84.1.238:10296
+mytv promo 2 hd
+http://antm.dynu.net:14285/rtp/232.84.3.195:11092
 mytv promo 3 576p
 http://antm.dynu.net:14285/rtp/232.84.1.4:7998
 quoc hoi tv hd
