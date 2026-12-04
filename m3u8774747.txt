@@ -10411,62 +10411,349 @@ antm.dynu.net:14285
 vtv1 hd
 http://antm.dynu.net:14285/rtp/232.84.1.117:10254
 http://antm.dynu.net:14285/rtp/232.84.3.247:11404
+vtv1 hd
+http://antm.dynu.net:14285/rtp/232.84.1.27:8136
 vtv2 hd
 http://antm.dynu.net:14285/rtp/232.84.2.31:10594
 http://antm.dynu.net:14285/rtp/232.84.3.248:11410
+vtv2 406p
+http://antm.dynu.net:14285/rtp/232.84.1.39:8208
 vtv3 hd
 http://antm.dynu.net:14285/rtp/232.84.1.118:10260
 http://antm.dynu.net:14285/rtp/232.84.3.249:11416
+vtv3 406p
+http://antm.dynu.net:14285/rtp/232.84.1.28:8142
 vtv4 hd
 http://antm.dynu.net:14285/rtp/232.84.3.106:10600
 http://antm.dynu.net:14285/rtp/232.84.2.32:10600
 http://antm.dynu.net:14285/rtp/232.84.3.250:11422
+vtv4 406p
+http://antm.dynu.net:14285/rtp/232.84.1.40:8214
 vtv5 hd
 http://antm.dynu.net:14285/rtp/232.84.2.33:10606
 http://antm.dynu.net:14285/rtp/232.84.3.251:11428
+vtv5 406p
+http://antm.dynu.net:14285/rtp/232.84.1.41:8220
 vtv5 tay nam bo hd
 http://antm.dynu.net:14285/rtp/232.84.3.86:11542
+vtv5 tay nam bo 406p
+http://antm.dynu.net:14285/rtp/232.84.3.85:11536
 vtv5 tay nguyen hd
 http://antm.dynu.net:14285/rtp/232.84.3.66:11656
+vtv5 tay nguyen 406p
+http://antm.dynu.net:14285/rtp/232.84.3.67:11650
 vtv7 hd
 http://antm.dynu.net:14285/rtp/232.84.2.202:10996
+vtv7 406p
+http://antm.dynu.net:14285/rtp/232.84.2.201:10990
 vtv8 hd
 http://antm.dynu.net:14285/rtp/232.84.2.34:10612
 http://antm.dynu.net:14285/rtp/232.84.3.104:10612
+vtv8 406p
+http://antm.dynu.net:14285/rtp/232.84.2.201:10990
 vtv9 hd
 http://antm.dynu.net:14285/rtp/232.84.2.35:10618
+vtv9 406p
+http://antm.dynu.net:14285/rtp/232.84.1.241:9420
 vtv10 hd
 http://antm.dynu.net:14285/rtp/232.84.1.119:10266
 http://antm.dynu.net:14285/rtp/232.84.3.252:11434
-vtv1 hd
-http://antm.dynu.net:14285/rtp/232.84.1.27:8136
-vtv2 406p
-http://antm.dynu.net:14285/rtp/232.84.1.39:8208
-vtv3 406p
-http://antm.dynu.net:14285/rtp/232.84.1.28:8142
-vtv4 406p
-http://antm.dynu.net:14285/rtp/232.84.1.40:8214
-vtv5 406p
-http://antm.dynu.net:14285/rtp/232.84.1.41:8220
-vtv5 tay nam bo 406p
-http://antm.dynu.net:14285/rtp/232.84.3.85:11536
-vtv5 tay nguyen 406p
-http://antm.dynu.net:14285/rtp/232.84.3.67:11650
-vtv7 406p
-http://antm.dynu.net:14285/rtp/232.84.2.201:10990
-vtv8 406p
-http://antm.dynu.net:14285/rtp/232.84.2.201:10990
-vtv9 406p
-http://antm.dynu.net:14285/rtp/232.84.1.241:9420
 vtv10 406p
 http://antm.dynu.net:14285/rtp/232.84.1.42:8226
 vietmam today hd
 http://antm.dynu.net:14285/rtp/232.84.1.234:10290
 http://antm.dynu.net:14285/rtp/232.84.2.181:10290
-un
-http://antm.dynu.net:14285/rtp/232.84.3.125:10434
 qpvn hd
 http://antm.dynu.net:14285/rtp/232.84.3.127:10816
+qpvn 576p
+http://antm.dynu.net:14285/rtp/232.84.1.228:9342
+antv 406p
+http://antm.dynu.net:14285/rtp/232.84.1.212:9246
+on sports hd
+http://antm.dynu.net:14285/rtp/232.84.3.242:11374
+http://antm.dynu.net:14285/rtp/232.84.1.207:9216
+on sports 406p
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+on sports + hd
+http://antm.dynu.net:14285/rtp/232.84.3.75:11602
+on sports + 406p
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+on sports news hd
+http://antm.dynu.net:14285/rtp/232.84.2.193:10942
+on football hd
+http://antm.dynu.net:14285/rtp/232.84.1.210:9234
+on football 406p
+http://antm.dynu.net:14285/rtp/232.84.1.138:8802
+on golf hd
+http://antm.dynu.net:14285/rtp/232.84.2.246:10876
+on bibi hd
+http://antm.dynu.net:14285/rtp/232.84.3.217:11224
+on bibi 406p
+http://antm.dynu.net:14285/rtp/232.84.1.206:9210
+on cine hd
+http://antm.dynu.net:14285/rtp/232.84.3.72:11620
+on cine 406p
+http://antm.dynu.net:14285/rtp/232.84.1.205:9204
+on e channel hd
+http://antm.dynu.net:14285/rtp/232.84.3.76:11596
+on e channel 406p
+http://antm.dynu.net:14285/rtp/232.84.1.193:9132
+on info tv hd
+http://antm.dynu.net:14285/rtp/232.84.3.73:11614
+on info tv 406p
+http://antm.dynu.net:14285/rtp/232.84.2.191:10930
+on movies hd
+http://antm.dynu.net:14285/rtp/232.84.2.190:10924
+on music hd
+http://antm.dynu.net:14285/rtp/232.84.3.70:11632
+on music 406p
+http://antm.dynu.net:14285/rtp/232.84.2.192:10936
+on o2tv hd
+http://antm.dynu.net:14285/rtp/232.84.3.74:11608
+on o2tv 406p
+http://antm.dynu.net:14285/rtp/232.84.1.26:8130
+on phim viet hd
+http://antm.dynu.net:14285/rtp/232.84.3.77:11590
+on phim viet 406p
+http://antm.dynu.net:14285/rtp/232.84.1.168:8982
+on style tv hd
+http://antm.dynu.net:14285/rtp/232.84.3.71:11626
+on style tv 406p
+http://antm.dynu.net:14285/rtp/232.84.1.244:9438
+on trending tv hd
+http://antm.dynu.net:14285/rtp/232.84.3.69:11638
+on trending tv 406p
+http://antm.dynu.net:14285/rtp/232.84.1.217:9276
+on vfamily hd
+http://antm.dynu.net:14285/rtp/232.84.3.68:11644
+on vfamily 406p
+http://antm.dynu.net:14285/rtp/232.84.1.245:10344
+on vie dramas hd
+http://antm.dynu.net:14285/rtp/232.84.3.218:11230
+on vie dramas 406p
+http://antm.dynu.net:14285/rtp/232.84.1.169:8988
+on vie giai tri hd
+http://antm.dynu.net:14285/rtp/232.84.3.78:11584
+on vie giai tri 406p
+http://antm.dynu.net:14285/rtp/232.84.1.143:8832
+htv2 hd
+http://antm.dynu.net:14285/rtp/232.84.2.182:9306
+htv3 hd
+http://antm.dynu.net:14285/rtp/232.84.3.56:11716
+htv4 hd
+http://antm.dynu.net:14285/rtp/232.84.3.55:11722
+htv5 hd
+http://antm.dynu.net:14285/rtp/232.84.3.199:11116
+htv7 hd
+http://antm.dynu.net:14285/rtp/232.84.1.223:9312
+htv9 hd
+http://antm.dynu.net:14285/rtp/232.84.1.224:9318
+htv the thao hd
+http://antm.dynu.net:14285/rtp/232.84.3.88:11524
+htvc ca nhac hd
+http://antm.dynu.net:14285/rtp/232.84.3.54:11728
+htvc du lich va cuoc song hd
+http://antm.dynu.net:14285/rtp/232.84.3.53:11734
+htvc du lich va cuoc song 576p
+http://antm.dynu.net:14285/rtp/232.84.1.221:9300
+htvc gia dinh 576p
+http://antm.dynu.net:14285/rtp/232.84.1.170:8994
+htvc phim 576p
+http://antm.dynu.net:14285/rtp/232.84.1.105:8604
+htvc phu nu 576p
+http://antm.dynu.net:14285/rtp/232.84.1.127:8736
+htvc thuan viet 576p
+http://antm.dynu.net:14285/rtp/232.84.1.22:8106
+htvc plus 576p
+http://antm.dynu.net:14285/rtp/232.84.1.32:8166
+atv1 an giang hd
+http://antm.dynu.net:14285/rtp/232.84.3.161:10918
+atv1 an giang 406p
+http://antm.dynu.net:14285/rtp/232.84.2.113:8964
+atv2 an giang hd
+http://antm.dynu.net:14285/rtp/232.84.3.81:11566
+atv2 an giang 406p
+http://antm.dynu.net:14285/rtp/232.84.2.110:8742
+btv bac ninh hd
+http://antm.dynu.net:14285/rtp/232.84.3.100:11452
+btv bac ninh 406p
+http://antm.dynu.net:14285/rtp/232.84.2.89:8754
+ctv ca mau 406p
+http://antm.dynu.net:14285/rtp/232.84.2.117:8826
+crtv cao bang hd
+http://antm.dynu.net:14285/rtp/232.84.3.202:11134
+crtv cao bang 406p
+http://antm.dynu.net:14285/rtp/232.84.2.109:8844
+can tho 1 406p
+http://antm.dynu.net:14285/rtp/232.84.2.118:8838
+can tho 2 406p
+http://antm.dynu.net:14285/rtp/232.84.2.112:8940
+can tho 3 hd
+http://antm.dynu.net:14285/rtp/232.84.3.97:11470
+can tho 3 406p
+http://antm.dynu.net:14285/rtp/232.84.2.103:9072
+dnrt1 da nang 406p
+http://antm.dynu.net:14285/rtp/232.84.1.146:8850
+dnrt2 da nang 406p
+http://antm.dynu.net:14285/rtp/232.84.3.122:8856
+drt dak lak hd
+http://antm.dynu.net:14285/rtp/232.84.3.99:11464
+drt dak lak 406p
+http://antm.dynu.net:14285/rtp/232.84.1.149:8868
+dtv dien bien 406p
+http://antm.dynu.net:14285/rtp/232.84.3.116:8880
+dnnrtv1 dong nai hd
+http://antm.dynu.net:14285/rtp/232.84.3.112:10762
+dnnrtv1 dong nai 406p
+http://antm.dynu.net:14285/rtp/232.84.1.152:8886
+dnnrtv2 dong nai 406p
+http://antm.dynu.net:14285/rtp/232.84.1.153:8892
+thdt1 dong thap 406p
+http://antm.dynu.net:14285/rtp/232.84.1.154:8898
+gtv gia lai 406p
+http://antm.dynu.net:14285/rtp/232.84.3.138:8904
+hanoitv1 hd
+http://antm.dynu.net:14285/rtp/232.84.3.143:10738
+hanoitv1 406p
+http://antm.dynu.net:14285/rtp/232.84.1.29:8148
+hanoitv2 hd
+http://antm.dynu.net:14285/rtp/232.84.3.137:10744
+hanoitv2 406p
+http://antm.dynu.net:14285/rtp/232.84.1.23:8112
+bhttv ha tinh hd
+http://antm.dynu.net:14285/rtp/232.84.3.134:10768
+bhttv ha tinh 406p
+http://antm.dynu.net:14285/rtp/232.84.2.96:8922
+thp hai phong hd
+http://antm.dynu.net:14285/rtp/232.84.3.142:10780
+thp hai phong 720p
+http://antm.dynu.net:14285/rtp/232.84.2.104:8934
+thp3 hai phong hd
+http://antm.dynu.net:14285/rtp/232.84.3.83:11554
+thp3 hai phong 406p
+http://antm.dynu.net:14285/rtp/232.84.3.82:11560
+huetv 406p
+http://antm.dynu.net:14285/rtp/232.84.2.106:9120
+hytv hung yen hd
+http://antm.dynu.net:14285/rtp/232.84.3.110:10786
+hytv hung yen 406p
+http://antm.dynu.net:14285/rtp/232.84.2.84:8952
+ktv khanh hoa 406p
+http://antm.dynu.net:14285/rtp/232.84.2.99:8958
+ktv1 khanh hoa 406p
+http://antm.dynu.net:14285/rtp/232.84.2.74:9024
+ltv lai chau hd
+http://antm.dynu.net:14285/rtp/232.84.3.133:9174
+ltv1 lam dong hd
+http://antm.dynu.net:14285/rtp/232.84.3.58:11704
+ltv1 lam dong 406p
+http://antm.dynu.net:14285/rtp/232.84.2.78:8976
+ltv2 lam dong hd
+http://antm.dynu.net:14285/rtp/232.84.3.87:11530
+ltv2 lam dong 406p
+http://antm.dynu.net:14285/rtp/232.84.2.77:8820
+lstv lang son hd
+http://antm.dynu.net:14285/rtp/232.84.3.203:11140
+lstv lang son 406p
+http://antm.dynu.net:14285/rtp/232.84.2.107:8646
+thlc lao cai 406p
+http://antm.dynu.net:14285/rtp/232.84.2.93:8718
+natv nghe an hd
+http://antm.dynu.net:14285/rtp/232.84.2.198:10972
+natv nghe an 406p
+http://antm.dynu.net:14285/rtp/232.84.2.101:9012
+nbtv ninh binh hd
+http://antm.dynu.net:14285/rtp/232.84.3.89:11518
+nbtv ninh binh hd
+http://antm.dynu.net:14285/rtp/232.84.2.80:9018
+ptv phu tho hd
+http://antm.dynu.net:14285/rtp/232.84.3.148:10792
+ptv phu tho 406p
+http://antm.dynu.net:14285/rtp/232.84.2.95:9030
+qngtv1 quang ngai hd
+http://antm.dynu.net:14285/rtp/232.84.3.46:11776
+qngtv2 quang ngai hd
+http://antm.dynu.net:14285/rtp/232.84.3.80:11572
+qngtv2 quang ngai 406p
+http://antm.dynu.net:14285/rtp/232.84.3.115:8970
+qtv1 quang ninh hd
+http://antm.dynu.net:14285/rtp/232.84.1.248:10978
+qtv1 quang ninh hd
+http://antm.dynu.net:14285/rtp/232.84.3.105:9060
+qtv3 quang ninh hd
+http://antm.dynu.net:14285/rtp/232.84.1.249:10984
+qttv quang tri hd
+http://antm.dynu.net:14285/rtp/232.84.3.46:11776
+qttv quang tri 406p
+http://antm.dynu.net:14285/rtp/232.84.2.105:9066
+stv son la 406p
+http://antm.dynu.net:14285/rtp/232.84.1.184:9078
+tn1 thai nguyen hd
+http://antm.dynu.net:14285/rtp/232.84.3.146:10774
+tn1 thai nguyen 406p
+http://antm.dynu.net:14285/rtp/232.84.2.87:9096
+ttv thanh hoa hd
+http://antm.dynu.net:14285/rtp/232.84.3.198:11110
+ttv thanh hoa 406p
+http://antm.dynu.net:14285/rtp/232.84.2.111:9102
+thtg tien giang hd
+http://antm.dynu.net:14285/rtp/232.84.3.204:11146
+thtg tien giang 406p
+http://antm.dynu.net:14285/rtp/232.84.1.189:9108
+tn tay ninh 406p
+http://antm.dynu.net:14285/rtp/232.84.1.171:9000
+ttv tuyen quang 406p
+http://antm.dynu.net:14285/rtp/232.84.2.91:9138
+thvl1 hd
+http://antm.dynu.net:14285/rtp/232.84.3.152:10882
+thvl1 406p
+http://antm.dynu.net:14285/rtp/232.84.1.195:9144
+thvl2 hd
+http://antm.dynu.net:14285/rtp/232.84.3.164:10888
+thvl2 406p
+http://antm.dynu.net:14285/rtp/232.84.1.196:9150
+thvl3 hd
+http://antm.dynu.net:14285/rtp/232.84.3.165:10900
+thvl3 406p
+http://antm.dynu.net:14285/rtp/232.84.3.151:10894
+thvl4 hd
+http://antm.dynu.net:14285/rtp/232.84.3.160:10912
+thvl4 406p
+http://antm.dynu.net:14285/rtp/232.84.3.150:10906
+thvl5 406p
+http://antm.dynu.net:14285/rtp/232.84.2.102:9114
+mytv 1 hd
+http://antm.dynu.net:14285/rtp/232.84.3.50:11752
+mytv 1 576p
+http://antm.dynu.net:14285/rtp/232.84.1.123:10320
+mytv promo 1 hd
+http://antm.dynu.net:14285/rtp/232.84.3.195:11092
+mytv promo 2 hd
+http://antm.dynu.net:14285/rtp/232.84.1.238:10296
+mytv promo 3 576p
+http://antm.dynu.net:14285/rtp/232.84.1.4:7998
+quoc hoi tv hd
+http://antm.dynu.net:14285/rtp/232.84.3.1:10278
+mytv event 801 hd
+http://antm.dynu.net:14285/rtp/232.84.2.175:10858
+mytv event 802 hd
+http://antm.dynu.net:14285/rtp/232.84.2.176:10864
+mytv event 803 hd
+http://antm.dynu.net:14285/rtp/232.84.2.195:10954
+mytv event 804 hd
+http://antm.dynu.net:14285/rtp/232.84.2.196:10960
+spotv hd
+http://antm.dynu.net:14285/rtp/232.84.2.141:10666
+http://antm.dynu.net:14285/rtp/232.84.3.111:10666
+http://antm.dynu.net:14285/rtp/232.84.3.49:11758
+spotv 406p
+http://antm.dynu.net:14285/rtp/232.84.1.11:8040
+spotv2 hd
+http://antm.dynu.net:14285/rtp/232.84.2.142:10672
+http://antm.dynu.net:14285/rtp/232.84.3.129:10672
+http://antm.dynu.net:14285/rtp/232.84.3.48:11764
+spotv2 406p
+http://antm.dynu.net:14285/rtp/232.84.1.12:8046
 
 --mpd station--
 
@@ -10545,7 +10832,7 @@ vtv3 hd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
+#KODIPROP:inputstream.adaptive.license_key=
 https://livezenatm.vtvprime.vn/live/data8/VTV3_HD/Live_DASHDRM/VTV3_HD.mpd
 vtv6 hd
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
