@@ -298,11 +298,6 @@ antv 406p
 http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
 tn1 thai nguyen 720p
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
-natv nghe an hd
-https://live.truyenhinhnghean.vn/hls/na1/index.m3u8
-ttv tuyen quang 720p
-https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8
-https://streaming.tuyenquangtv.vn/channel/tuyenquang/chunks.m3u8
 vietnam today hd
 https://amg01923-amg01923c162-amgplt0456.playout.now3.amagi.tv/playlist_1e4d76a3_88353259571126965.m3u8
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
