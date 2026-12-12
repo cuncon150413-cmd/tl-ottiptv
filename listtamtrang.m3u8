@@ -12,6 +12,8 @@
 
 -- update #6 20:10 2/12/2026 update link kênh do link cũ die, mấy kênh không bị ảnh hưởng độ phân giải --
 
+-- update #7 19:53 12/2/2026 thêm kênh ON Sports + vào với độ phân giải 720p --
+
 #EXTINF:-1 tvg-id="vtv1hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/31/VTV1_logo_%282026-nay%29.png/revision/latest/scale-to-width-down/1000?cb=20260907124651&path-prefix=vi" group-title="VTV",VTV1
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/db/VTV2_logo_%282026-nay%29.png/revision/latest?cb=20260907124810&path-prefix=vi" group-title="VTV",VTV2
@@ -52,7 +54,8 @@ https://livesct.vtvprime.vn/vtvcabvtvgo/PHIM_VIET/sc-gaFEAQ/v2_index.m3u8
 https://livesct.vtvprime.vn/vtvcabvtvgo/VAN_HOA/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onechannel" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/69/ON_E_Channel_08-04-2023.png/revision/latest/scale-to-width-down/1200?cb=20231122022922&path-prefix=vi" group-title="VTVCab",ON E Channel
 https://livesct.vtvprime.vn/vtvcabvtvgo/E_CHANNEL/sc-gaFEAQ/v2_index.m3u8
-#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
+#EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
 https://livesct.vtvprime.vn/vtvcabvtvgo/D_DRAMAS_HD/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="ono2tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbtB_O2Bsd0C0E81kcXkgmoFpTKLMGs1DD0Q&s" group-title="VTVCab",ON O2TV
 https://livesct.vtvprime.vn/vtvcabvtvgo/O2_TV/sc-gaFEAQ/v2_index.m3u8
