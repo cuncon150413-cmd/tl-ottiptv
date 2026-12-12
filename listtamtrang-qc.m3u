@@ -30,12 +30,12 @@
 -- 11/12/2026 --
 -- 25 lần văng game --
 -- kênh bị đánh là SCTV13 720p xuống 480p, DNRT2 Đà Nẵng 480p xuống 360p, HanoiTV2 720p xuống 480p, THP Hải Phòng 720p xuống 480p, VTV5 720p xuống 480p, LTV1 Lâm Đồng 720p xuống 480p, THVL1 720p xuống 576p, VTV5 Tây Nam Bộ 720p xuống 480p, QNGTV1 Quảng Ngãi 720p xuống 480p, KTV1 Khánh Hòa 720p xuống 480p, HTV4 bị xóa do giới hạn độ phân giải tối thiểu, TTV Thanh Hóa 720p xuống 480p, STV Sơn La 720p xuống 480p, Cần Thơ 2 720p xuống 480p , Cần Thơ 3 720p xuống 480p, VTV2 720p xuống 576p, HTV7 bị xóa do giới hạn độ phân giải tối thiểu, SCTV20 720p xuống 480p, SCTV7 720p xuống 480p, VTV4 720p xuống 480p, ĐNNRTV1 Đồng Nai 720p xuống 480p, QNGTV2 Quảng Ngãi 720p xuống 480p, THVL5 bị xóa do giới hạn độ phân giải tối thiểu, SCTV11 720p xuống 480p, HTV2 bị xóa do giới hạn độ phân giải tối thiểu --
--- note: kỷ lục số kênh ảnh hưởng cao nhất --
+-- note: kỷ lục số kênh ảnh hưởng cao nhất do máy lag chưa khởi động lại + combo quảng cáo nặng và quảng cáo bắt vô ch play để tắt --
 
 -- 12/12/2026 --
--- 0 lần văng game --
--- kênh bị đánh là chưa bắt đầu --
--- note: ON Sports + tham gia vào trò chơi --
+-- 8 lần văng game --
+-- kênh bị đánh là NBTV Ninh Bình (aka NBTV Nỗi Buồn) 480p xuống 360p, ON Sytle 720p xuống 480p, SCTV Phim Tổng Hợp 720p xuống 480p, VTV10 720p xuống 480p, ON Vie Giải Trí 720p xuống 480p, SCTV18 720p xuống 480p, ON Phim Việt 720p xuống 480p --
+-- note: ON Sports + tham gia vào trò chơi, đáng buồn thay đến cuối quảng cáo cuối cùng trong lúc đã 7 lần văng thì ra quảng cáo nặng dẫn đến văng game lúc xem dẫn đến lên 8 lần nên không thể lập kỷ lục ngày ít kênh ảnh hưởng nhất --
 
 #EXTINF:-1 tvg-id="vtv1hd" tvg-name="vtv1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/VTV1_logo_2013_final.svg" group-title="VTV",VTV1
 https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m3u8
@@ -70,9 +70,9 @@ https://luuchieu.truyenhinhso.vn/media/live/74CE8EB8C9F813053E704DE6/index.m3u8
 https://liveh12.vtvprime.vn/hls/QPTV/03.m3u8
 
 #EXTINF:-1 tvg-id="onviegiaitri" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/32/ON_Vie_Gi%E1%BA%A3i_tr%C3%AD.png/revision/latest?cb=20240817111510&path-prefix=vi" group-title="VTVCab",ON Vie Giải Trí
-https://livesct.vtvprime.vn/vtvcabvtvgo/GIAITRI_TV_HD/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/GIAITRI_TV_HD/sc-gaFEAQ/v1_index.m3u8
 #EXTINF:-1 tvg-id="onphimviet" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/41/ON_Phim_Vi%E1%BB%87t_08-09-2021.png/revision/latest?cb=20230606020123&path-prefix=vi" group-title="VTVCab",ON Phim Việt
-https://livesct.vtvprime.vn/vtvcabvtvgo/PHIM_VIET/sc-gaFEAQ/v2_index.m3u8
+https://livesct.vtvprime.vn/vtvcabvtvgo/PHIM_VIET/sc-gaFEAQ/v1_index.m3u8
 #EXTINF:-1 tvg-id="onmovies" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/19/ON_Movies_logo.png/revision/latest/scale-to-width-down/1200?cb=20221211044023&path-prefix=vi" group-title="VTVCab",ON Movies
 https://livesct.vtvprime.vn/vtvcabvtvgo/VAN_HOA/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onechannel" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/69/ON_E_Channel_08-04-2023.png/revision/latest/scale-to-width-down/1200?cb=20231122022922&path-prefix=vi" group-title="VTVCab",ON E Channel
@@ -119,7 +119,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv11" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/d7/SCTV11_logo_2022.png/revision/latest?cb=20220428035154&path-prefix=vi" group-title="SCTV",SCTV11
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv12" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/e3/SCTV12_logo_b%E1%BA%A3n_2.png/revision/latest/scale-to-width-down/200?cb=20230630083649&path-prefix=vi" group-title="SCTV",SCTV12
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/playlist_720p.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv13" tvg-logo="https://static.wikia.nocookie.net/logos/images/0/0a/SCTV13_logo_2017.png/revision/latest?cb=20210821040109&path-prefix=vi" group-title="SCTV",SCTV13
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv14" tvg-logo="https://static.wikia.nocookie.net/logos/images/2/21/SCTV14.png/revision/latest?cb=20210820042328&path-prefix=vi" group-title="SCTV",SCTV14
@@ -127,13 +127,13 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv16" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/aa/SCTV16.png/revision/latest?cb=20210820043927&path-prefix=vi" group-title="SCTV",SCTV16
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv18" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/dd/SCTV18_logo_2020.png/revision/latest/scale-to-width-down/985?cb=20220223142129&path-prefix=vi" group-title="SCTV",SCTV18
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/playlist_720p.m3u8
+https://live.org.sctvonline.vn/qoVocsfPs5/sctv18/video_ld/playlist.m3u8
 #EXTINF:-1 tvg-id="sctv19" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/ef/SCTV19.png/revision/latest/scale-to-width-down/1200?cb=20240131141543&path-prefix=vi" group-title="SCTV",SCTV19
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctv20" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/b1/SCTV20.png/revision/latest?cb=20210821042852&path-prefix=vi" group-title="SCTV",SCTV20
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sctvhdpth" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/41/SCTV_Phim_T%E1%BB%95ng_h%E1%BB%A3p_logo_19-01-2023.png/revision/latest?cb=20230323081029&path-prefix=vi" group-title="SCTV",SCTV PHIM
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_720p.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_480p.m3u8
 
 #EXTINF:-1 tvg-id="htv1" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/9f/HTV1_30-12-2024.png/revision/latest/scale-to-width-down/1000?cb=20260414043039&path-prefix=vi" group-title="HTV",HTV1
 https://tv.vietanhtv.top/htv/htv.php?id=2631
@@ -212,7 +212,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-quangninh1tv/playlist_480p.m
 #EXTINF:-1 tvg-id="quangninh3" tvg-name="QTV3 Quảng Ninh" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/7d/QTV3.png/revision/latest?cb=20230527102016&path-prefix=vi" group-title="Địa Phương",QTV3 Quảng Ninh
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-quangninh3tv/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="sonla" tvg-name="STV Sơn La" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/73/STV_Son_La.png/revision/latest/scale-to-width-down/1200?cb=20250626171925&path-prefix=vi" group-title="Địa Phương",STV Sơn La
-https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-720p.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-480p.m3u8
 #EXTINF:-1 tvg-id="tayninh1" tvg-name="TN Tây Ninh" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/6c/TN_Tay_Ninh_logo.png/revision/latest/scale-to-width-down/200?cb=20251224165755&path-prefix=vi" group-title="Địa Phương",TN Tây Ninh
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-tayninhtv/playlist_480p.m3u8
 #EXTINF:-1 tvg-id="thainguyen" tvg-name="TN Thái Nguyên" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/11/TN_logo_2025.png/revision/latest?cb=20250707111207&path-prefix=vi" group-title="Địa Phương",TN Thái Nguyên
