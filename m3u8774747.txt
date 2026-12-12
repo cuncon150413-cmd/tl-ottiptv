@@ -3964,8 +3964,10 @@ sctv20 480p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/playlist_480p.m3u8
 sctv20 360p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/playlist_360p.m3u8
-sctv phim tong hop 720p
+sctv phim tong hop hd
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_1080p.m3u8
+sctv phim tong hop 720p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_720p.m3u8
 sctv phim tong hop 480p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_480p.m3u8
@@ -4013,6 +4015,15 @@ thvl1 480p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_480p.m3u8
 thvl1 360p
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_360p.m3u8
+on sports + hd
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master_1080p.m3u8
+on sports + 720p
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master_720p.m3u8
+on sports + 480p
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master_480p.m3u8
+on sports + 360p
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master_360p.m3u8
 
 vtvgolive-ssaimh.vtvdigital.vn
 vtv1 hd
@@ -4282,8 +4293,10 @@ sctv20 480p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctv20/playlist_480p.m3u8
 sctv20 360p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctv20/playlist_360p.m3u8
-sctv phim tong hop 720p
+sctv phim tong hop hd
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctvpth/master.m3u8
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctvpth/playlist_1080p.m3u8
+sctv phim tong hop 720p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctvpth/playlist_720p.m3u8
 sctv phim tong hop 480p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/sctvpth/playlist_480p.m3u8
@@ -4331,6 +4344,15 @@ thvl1 480p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_480p.m3u8
 thvl1 360p
 https://vtvgolive-ssaimh.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_360p.m3u8
+on sports + hd
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vtvcab6/master.m3u8
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vtvcab6/master_1080p.m3u8
+on sports + 720p
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vtvcab6/master_720p.m3u8
+on sports + 480p
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vtvcab6/master_480p.m3u8
+on sports + 360p
+https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vtvcab6/master_360p.m3u8
 
 kenhdp-vtvgo.vtvdigital.vn
 ctv ca mau 720p
@@ -4354,6 +4376,17 @@ stv son la 480p
 https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-480p.m3u8
 stv son la 360p
 https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-360p.m3u8
+vtvgo event 2 hd
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_1-720p.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
 
 events.vtvdigital.vn
 ctv ca mau 720p
@@ -4377,6 +4410,17 @@ stv son la 480p
 https://events.vtvdigital.vn/kenhdp/sonla-480p.m3u8
 stv son la 360p
 https://events.vtvdigital.vn/kenhdp/sonla-360p.m3u8
+vtvgo event 2 hd
+https://events.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+https://events.vtvdigital.vn/livestream/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://events.vtvdigital.vn/livestream/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://events.vtvdigital.vn/livestream/hanoiaudio_1-720p.m3u8
+https://events.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://events.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
+https://events.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
 
 vtvgolive-vtv.vtvdigital.vn
 ctv ca mau 720p
@@ -4400,6 +4444,17 @@ stv son la 480p
 https://vtvgolive-vtv.vtvdigital.vn/kenhdp/sonla-480p.m3u8
 stv son la 360p
 https://vtvgolive-vtv.vtvdigital.vn/kenhdp/sonla-360p.m3u8
+vtvgo event 2 hd
+https://vtvgolive-vtv.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_1-720p.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
 
 vtvgolive-qt.vtvdigital.vn
 ctv ca mau 720p
@@ -4423,6 +4478,43 @@ stv son la 480p
 https://vtvgolive-qt.vtvdigital.vn/kenhdp/sonla-480p.m3u8
 stv son la 360p
 https://vtvgolive-qt.vtvdigital.vn/kenhdp/sonla-360p.m3u8
+vtvgo event 2 hd
+https://vtvgolive-qt.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_1-720p.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+
+vtvgolivesmarttv2-aws-tn.vtvdigital.vn
+vtvgo event 2 hd
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/thethao_02-1080p.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_1-720p.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_2-720p.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_2-manifest.m3u8
+
+d2msoi9s9viefm.cloudfront.net
+vtvgo event 2 hd
+https://d2msoi9s9viefm.cloudfront.net/thethao_02-1080p.m3u8
+https://d2msoi9s9viefm.cloudfront.net/thethao_02-manifest.m3u8
+vtvgo event 2 720p
+https://d2msoi9s9viefm.cloudfront.net/thethao_02-720p.m3u8
+hanoi fm90 720p
+https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_1-720p.m3u8
+https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_1-manifest.m3u8
+hanoi fm96 720p
+https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_2-720p.m3u8
+https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_2-manifest.m3u8
 
 vtvgolive-vtclc1.vtvdigital.vn
 crtv cao bang 720p
