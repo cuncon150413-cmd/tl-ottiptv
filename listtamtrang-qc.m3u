@@ -37,6 +37,11 @@
 -- kênh bị đánh là NBTV Ninh Bình (aka NBTV Nỗi Buồn) 480p xuống 360p, ON Sytle 720p xuống 480p, SCTV Phim Tổng Hợp 720p xuống 480p, VTV10 720p xuống 480p, ON Vie Giải Trí 720p xuống 480p, SCTV18 720p xuống 480p, ON Phim Việt 720p xuống 480p --
 -- note: ON Sports + tham gia vào trò chơi, đáng buồn thay đến cuối quảng cáo cuối cùng trong lúc đã 7 lần văng thì ra quảng cáo nặng dẫn đến văng game lúc xem dẫn đến lên 8 lần nên không thể lập kỷ lục ngày ít kênh ảnh hưởng nhất --
 
+-- 13/12/2026 --
+-- 1 lần văng game --
+-- kênh bị đánh là SCTV7 720p xuống 480p --
+-- note: đã lập kỷ lục số kênh ảnh hưởng thấp nhất chỉ 1 kênh --
+
 #EXTINF:-1 tvg-id="vtv1hd" tvg-name="vtv1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/VTV1_logo_2013_final.svg" group-title="VTV",VTV1
 https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" tvg-name="vtv2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/VTV2_logo_2013_final.svg" group-title="VTV",VTV2
