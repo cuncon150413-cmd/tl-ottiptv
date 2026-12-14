@@ -42,6 +42,11 @@
 -- kênh bị đánh là SCTV7 480p xuống 360p --
 -- note: đã lập kỷ lục số kênh ảnh hưởng thấp nhất chỉ 1 kênh --
 
+-- 14/12/2026 --
+-- 0 lần văng game --
+-- kênh bị đánh là khống có kênh nào bị đánh --
+-- note: lần này lại lập kỷ lục số kênh ảnh hưởng thấp là không có kênh nào, 1 phần nhờ quảng cáo shoppe của google có trò chơi xếp chính mảnh biểu tượng ứng dụng và xếp xong cho tắt luôn, còn nhẹ nữa  --
+
 #EXTINF:-1 tvg-id="vtv1hd" tvg-name="vtv1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/VTV1_logo_2013_final.svg" group-title="VTV",VTV1
 https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" tvg-name="vtv2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/VTV2_logo_2013_final.svg" group-title="VTV",VTV2
