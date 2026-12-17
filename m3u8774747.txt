@@ -325,6 +325,10 @@ vtvgo event 1 720p
 https://sgai-us.vimai.io/v1/media/6c95112c-d94f-4d9b-bab5-f6bbad538f84/720p.m3u8
 vtvgo event 1 480p
 https://sgai-us.vimai.io/v1/media/6c95112c-d94f-4d9b-bab5-f6bbad538f84/480p.m3u8
+vtv6 hd
+https://124-192-121-1-p8080.cuncon150413.workers.dev/vtv6.m3u8
+atv3 an giang hd
+https://atv3proxy.tdv.dpdns.org/
 
 fm khac
 quang nam radio
