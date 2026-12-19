@@ -62,6 +62,11 @@
 -- kênh bị đánh là Vietnam today 480p xuống 360p, CTV Cà Mau 480p xuống 360p, SCTV4 720p xuống 480p, SCTV3 720p xuống 480p, VTV3 576p xuống 480p --
 -- note: xem 2/3 quảng cáo để dồn thời gian chơi minecraft --
 
+-- 18/12/2026 --
+-- 0 lần văng game --
+-- kênh bị đánh là không có kênh nào bị đánh --
+-- note: thêm lại THP3 Hải Phòng do có thêm độ phân giải 480p, 360p của VTVPrime, vì lý do ôn tập và đi thi nên list sẽ tạm dừng trò chơi cho đến 1/2027 --
+
 #EXTINF:-1 tvg-id="vtv1hd" tvg-name="vtv1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/VTV1_logo_2013_final.svg" group-title="VTV",VTV1
 https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" tvg-name="vtv2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/VTV2_logo_2013_final.svg" group-title="VTV",VTV2
@@ -204,6 +209,8 @@ https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hanoi2tv/live/hanoi2tv_48
 https://vtvgolive-ott3.vtvdigital.vn/live/hatinhtv/chunklist_1.m3u8
 #EXTINF:-1 tvg-id="haiphong" tvg-name="THP Hải Phòng" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/THP_logo.svg/500px-THP_logo.svg.png" group-title="Địa Phương",THP Hải Phòng
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/haiphongtv/live/haiphongtv_480p/chunks.m3u8
+#EXTINF:-1 tvg-id="haiphong3" tvg-name="THP3 Hải Phòng" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/b4/THP3_2026.png/revision/latest/scale-to-width-down/1000?cb=20260101113817&path-prefix=vi" group-title="Địa Phương",THP3 Hải Phòng
+https://liveh34.vtvprime.vn/hls/HAIPHONG3/02.m3u8
 #EXTINF:-1 tvg-id="hue" tvg-name="HuếTV Huế" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e9/LogoHueTV_2025.png" group-title="Địa Phương",HuếTV Huế
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/huetv/live/huetv_480p/chunks.m3u8
 #EXTINF:-1 tvg-id="hungyen" tvg-name="HYTV Hưng Yên" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/e2/HY_logo_2020.png/revision/latest/scale-to-width-down/985?cb=20221103132355&path-prefix=vi" group-title="Địa Phương",HYTV Hưng Yên

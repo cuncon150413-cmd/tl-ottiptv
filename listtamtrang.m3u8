@@ -12,7 +12,9 @@
 
 -- update #6 20:10 2/12/2026 update link kênh do link cũ die, mấy kênh không bị ảnh hưởng độ phân giải --
 
--- update #7 19:53 12/2/2026 thêm kênh ON Sports + vào với độ phân giải 720p --
+-- update #7 19:53 12/12/2026 thêm kênh ON Sports + vào với độ phân giải 720p --
+
+-- update #8 20:20 19/12/2026 địt mẹ xui vãi đéo lồn ra trong live play together có event 30 quá comment tên và id nhưng comment cố gắng nhưng đéo trúng thậm chí suýt trúng quá và thằng làm event này quê ở thanh hóa lồn cặc, xóa con mẹ TTV Thanh Hóa đi là vừa --
 
 #EXTINF:-1 tvg-id="vtv1hd" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/31/VTV1_logo_%282026-nay%29.png/revision/latest/scale-to-width-down/1000?cb=20260907124651&path-prefix=vi" group-title="VTV",VTV1
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
@@ -55,7 +57,8 @@ https://livesct.vtvprime.vn/vtvcabvtvgo/VAN_HOA/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onechannel" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/69/ON_E_Channel_08-04-2023.png/revision/latest/scale-to-width-down/1200?cb=20231122022922&path-prefix=vi" group-title="VTVCab",ON E Channel
 https://livesct.vtvprime.vn/vtvcabvtvgo/E_CHANNEL/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="onsportsplus" tvg-logo="https://static.wikia.nocookie.net/266c4724-1568-42cf-9f48-84eadbd5653f/scale-to-width/755" group-title="VTVCab",ON Sports+
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="onviedramas" tvg-logo="https://static.wikia.nocookie.net/logos/images/3/30/ON_Vie_Dramas.png/revision/latest?cb=20240816025529&path-prefix=vi" group-title="VTVCab",ON Vie Dramas
 https://livesct.vtvprime.vn/vtvcabvtvgo/D_DRAMAS_HD/sc-gaFEAQ/v2_index.m3u8
 #EXTINF:-1 tvg-id="ono2tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbtB_O2Bsd0C0E81kcXkgmoFpTKLMGs1DD0Q&s" group-title="VTVCab",ON O2TV
 https://livesct.vtvprime.vn/vtvcabvtvgo/O2_TV/sc-gaFEAQ/v2_index.m3u8
@@ -224,7 +227,5 @@ https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-720p.m3u8
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 #EXTINF:-1 tvg-id="thainguyen" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/11/TN_logo_2025.png/revision/latest?cb=20250707111207&path-prefix=vi" group-title="Địa Phương",TN Thái Nguyên
 https://liveh34.vtvprime.vn/hls/THAINGUYENTV/02.m3u8
-#EXTINF:-1 tvg-id="thanhhoa" tvg-logo="https://static.wikia.nocookie.net/logos/images/5/56/TTV_Thanh_H%C3%B3a.png/revision/latest?cb=20180718183027&path-prefix=vi" group-title="Địa Phương",TTV Thanh Hóa
-https://github.com/cuncon150413-cmd/tl-ottiptv/raw/refs/heads/main/baotrikenhtruyenhinhtl.mp4
 #EXTINF:-1 tvg-id="tuyenquang" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/66/TTV_Tuy%C3%AAn_Quang.png/revision/latest?cb=20220731123650&path-prefix=vi" group-title="Địa Phương",TTV Tuyên Quang
 https://vtvgolive-vtclc1.vtvdigital.vn/hls/TUYENQUANG/tc-p720/index.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
