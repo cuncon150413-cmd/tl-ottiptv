@@ -5480,6 +5480,15 @@ vtv1 480p
 https://cmcdp3.vtvdigital.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://cmcdp3.vtvdigital.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://cmcdp3.vtvdigital.vn/hls/VTV2_HD/index.m3u8
+https://cmcdp3.vtvdigital.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://cmcdp3.vtvdigital.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://cmcdp3.vtvdigital.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://cmcdp3.vtvdigital.vn/hls/VTV2_HD/01.m3u8
 
 cmcdp2.vtvdigital.vn
 hanoitv1 720p
@@ -5688,6 +5697,15 @@ vtv1 480p
 https://67tz1gnwrvxic.cmccdn.net/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://67tz1gnwrvxic.cmccdn.net/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/index.m3u8
+https://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://67tz1gnwrvxic.cmccdn.net/hls/VTV2_HD/01.m3u8
 
 w2d0548bvazcc.cmccdn.net
 hanoitv1 720p
@@ -5896,6 +5914,15 @@ vtv1 480p
 https://n5uc9f51njliv.vcdn.cloud/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://n5uc9f51njliv.vcdn.cloud/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/index.m3u8
+https://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://n5uc9f51njliv.vcdn.cloud/hls/VTV2_HD/01.m3u8
 
 im4czwkxf7liv.vcdn.cloud
 hanoitv1 720p
@@ -6104,6 +6131,15 @@ vtv1 480p
 https://liveh12.seenow.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://liveh12.seenow.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://liveh12.seenow.vn/hls/VTV2_HD/index.m3u8
+https://liveh12.seenow.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://liveh12.seenow.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://liveh12.seenow.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://liveh12.seenow.vn/hls/VTV2_HD/01.m3u8
 
 liveh34.seenow.vn
 hanoitv1 720p
@@ -6312,6 +6348,15 @@ vtv1 480p
 https://liveh12.vtvprime.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://liveh12.vtvprime.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://liveh12.vtvprime.vn/hls/VTV2_HD/index.m3u8
+https://liveh12.vtvprime.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://liveh12.vtvprime.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://liveh12.vtvprime.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://liveh12.vtvprime.vn/hls/VTV2_HD/01.m3u8
 
 liveh34.vtvprime.vn
 hanoitv1 720p
@@ -6520,6 +6565,15 @@ vtv1 480p
 https://liveh12vng.vtvprime.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://liveh12vng.vtvprime.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://liveh12vng.vtvprime.vn/hls/VTV2_HD/index.m3u8
+https://liveh12vng.vtvprime.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://liveh12vng.vtvprime.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://liveh12vng.vtvprime.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://liveh12vng.vtvprime.vn/hls/VTV2_HD/01.m3u8
 
 liveh34vng.vtvprime.vn
 hanoitv1 720p
@@ -6728,6 +6782,15 @@ vtv1 480p
 https://liveh12byt.vtvprime.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://liveh12byt.vtvprime.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://liveh12byt.vtvprime.vn/hls/VTV2_HD/index.m3u8
+https://liveh12byt.vtvprime.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://liveh12byt.vtvprime.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://liveh12byt.vtvprime.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://liveh12byt.vtvprime.vn/hls/VTV2_HD/01.m3u8
 
 liveh34byt.vtvprime.vn
 hanoitv1 720p
@@ -6936,6 +6999,15 @@ vtv1 480p
 https://cdnet-cdn-02.onsports.vn/hls/VTV1_HD/02.m3u8
 vtv1 360p
 https://cdnet-cdn-02.onsports.vn/hls/VTV1_HD/01.m3u8
+vtv2 hd
+https://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/index.m3u8
+https://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/04.m3u8
+vtv2 720p
+https://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/03.m3u8
+vtv2 480p
+https://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/02.m3u8
+vtv2 360p
+https://cdnet-cdn-02.onsports.vn/hls/VTV2_HD/01.m3u8
 
 cdnet-cdn-03.onsports.vn
 hanoitv1 720p
