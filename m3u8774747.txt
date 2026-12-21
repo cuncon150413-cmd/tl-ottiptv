@@ -4397,6 +4397,15 @@ https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
 https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
 https://kenhdp-vtvgo.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov1-manifest.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov1-720p.m3u8
+vov2 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov2-manifest.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov247-manifest.m3u8
+https://kenhdp-vtvgo.vtvdigital.vn/livestream/vov247-720p.m3u8
 
 events.vtvdigital.vn
 ctv ca mau 720p
@@ -4431,6 +4440,15 @@ https://events.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
 https://events.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
 https://events.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://events.vtvdigital.vn/livestream/vov1-manifest.m3u8
+https://events.vtvdigital.vn/livestream/vov1-720p.m3u8
+vov2 720p
+https://events.vtvdigital.vn/livestream/vov2-manifest.m3u8
+https://events.vtvdigital.vn/livestream/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://events.vtvdigital.vn/livestream/vov247-manifest.m3u8
+https://events.vtvdigital.vn/livestream/vov247-720p.m3u8
 
 vtvgolive-vtv.vtvdigital.vn
 ctv ca mau 720p
@@ -4465,6 +4483,15 @@ https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
 https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
 https://vtvgolive-vtv.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov1-manifest.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov1-720p.m3u8
+vov2 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov2-manifest.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov247-manifest.m3u8
+https://vtvgolive-vtv.vtvdigital.vn/livestream/vov247-720p.m3u8
 
 vtvgolive-qt.vtvdigital.vn
 ctv ca mau 720p
@@ -4499,6 +4526,15 @@ https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
 https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_2-720p.m3u8
 https://vtvgolive-qt.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov1-manifest.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov1-720p.m3u8
+vov2 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov2-manifest.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov247-manifest.m3u8
+https://vtvgolive-qt.vtvdigital.vn/livestream/vov247-720p.m3u8
 
 vtvgolivesmarttv2-aws-tn.vtvdigital.vn
 vtvgo event 2 hd
@@ -4512,6 +4548,15 @@ https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
 https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_2-720p.m3u8
 https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov1-manifest.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov1-720p.m3u8
+vov2 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov2-manifest.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov247-manifest.m3u8
+https://vtvgolivesmarttv2-aws-tn.vtvdigital.vn/vov247-720p.m3u8
 
 d2msoi9s9viefm.cloudfront.net
 vtvgo event 2 hd
@@ -4520,11 +4565,20 @@ https://d2msoi9s9viefm.cloudfront.net/thethao_02-manifest.m3u8
 vtvgo event 2 720p
 https://d2msoi9s9viefm.cloudfront.net/thethao_02-720p.m3u8
 hanoi fm90 720p
-https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_1-720p.m3u8
-https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_1-manifest.m3u8
+https://d2msoi9s9viefm.cloudfront.net/hanoiaudio_1-720p.m3u8
+https://d2msoi9s9viefm.cloudfront.net/hanoiaudio_1-manifest.m3u8
 hanoi fm96 720p
-https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_2-720p.m3u8
-https://d2msoi9s9viefm.cloudfront.net/livestream/hanoiaudio_2-manifest.m3u8
+https://d2msoi9s9viefm.cloudfront.net/hanoiaudio_2-720p.m3u8
+https://d2msoi9s9viefm.cloudfront.net/hanoiaudio_2-manifest.m3u8
+vov1 720p
+https://d2msoi9s9viefm.cloudfront.net/vov1-manifest.m3u8
+https://d2msoi9s9viefm.cloudfront.net/vov1-720p.m3u8
+vov2 720p
+https://d2msoi9s9viefm.cloudfront.net/vov2-manifest.m3u8
+https://d2msoi9s9viefm.cloudfront.net/vov2-720p.m3u8
+vov5 đối ngoại 720p
+https://d2msoi9s9viefm.cloudfront.net/vov247-manifest.m3u8
+https://d2msoi9s9viefm.cloudfront.net/vov247-720p.m3u8
 
 vtvgolive-vtclc1.vtvdigital.vn
 crtv cao bang 720p
