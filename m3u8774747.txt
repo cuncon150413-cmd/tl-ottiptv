@@ -4602,22 +4602,22 @@ ttv tuyen quang 480p
 https://vtvgolive-vtclc1.vtvdigital.vn/hls/TUYENQUANG/tc-p480/index.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
 ttv tuyen quang 360p
 https://vtvgolive-vtclc1.vtvdigital.vn/hls/TUYENQUANG/tc-p360/index.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
+qttv quang tri 720p
+https://vtvgolive-vtclc1.vtvdigital.vn/api/hls/QUANGTRI/master.m3u8?pull=98958b351d18736e9fe7b55b7c8fa3e9a762ef5b3f1b16b753af2e4c36ae9c05
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/QUANGTRI/tc-p720/index.m3u8?pull=98958b351d18736e9fe7b55b7c8fa3e9a762ef5b3f1b16b753af2e4c36ae9c05
+qttv quang tri 480p
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/QUANGTRI/tc-p480/index.m3u8?pull=98958b351d18736e9fe7b55b7c8fa3e9a762ef5b3f1b16b753af2e4c36ae9c05
+qttv quang tri 360p
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/QUANGTRI/tc-p360/index.m3u8?pull=98958b351d18736e9fe7b55b7c8fa3e9a762ef5b3f1b16b753af2e4c36ae9c05
+ltv1 lam dong 720p
+https://vtvgolive-vtclc1.vtvdigital.vn/api/hls/LAMDONG1/master.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/LAMDONG1/tc-p720/index.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
+ltv1 lam dong 480p
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/LAMDONG1/tc-p480/index.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
+ltv1 lam dong 360p
+https://vtvgolive-vtclc1.vtvdigital.vn/hls/LAMDONG1/tc-p360/index.m3u8?pull=c98c5e886a68d7c20059d53f478f0545ebf72708156fa54f169be713886d5d65
 
 luuchieu1.vtcplay.vn
-crtv cao bang 720p
-https://luuchieu1.vtcplay.vn/api/hls/CAOBANG/master.m3u8?pull=9696a44714021d9f7241771acb4e2c33287299f2a7e4aff8eb56d464a4a92049
-https://luuchieu1.vtcplay.vn/hls/CAOBANG/tc-p720/index.m3u8?pull=9696a44714021d9f7241771acb4e2c33287299f2a7e4aff8eb56d464a4a92049
-crtv cao bang 480p 
-https://luuchieu1.vtcplay.vn/hls/CAOBANG/tc-p480/index.m3u8?pull=9696a44714021d9f7241771acb4e2c33287299f2a7e4aff8eb56d464a4a92049
-crtv cao bang 360p
-https://luuchieu1.vtcplay.vn/hls/CAOBANG/tc-p360/index.m3u8?pull=9696a44714021d9f7241771acb4e2c33287299f2a7e4aff8eb56d464a4a92049
-thlc lao cai 720p
-https://luuchieu1.vtcplay.vn/api/hls/LAOCAI/master.m3u8?pull=f99d409444141f69b8dfc49115ca1649b56a920213515a3e7a2106b54e906e9a
-https://luuchieu1.vtcplay.vn/hls/LAOCAI/tc-p720/index.m3u8?pull=f99d409444141f69b8dfc49115ca1649b56a920213515a3e7a2106b54e906e9a
-thlc lao cai 480p
-https://luuchieu1.vtcplay.vn/hls/LAOCAI/tc-p480/index.m3u8?pull=f99d409444141f69b8dfc49115ca1649b56a920213515a3e7a2106b54e906e9a
-thlc lao cai 360p
-https://luuchieu1.vtcplay.vn/hls/LAOCAI/tc-p360/index.m3u8?pull=f99d409444141f69b8dfc49115ca1649b56a920213515a3e7a2106b54e906e9a
 ttv tuyen quang 720p
 https://luuchieu1.vtcplay.vn/api/hls/TUYENQUANG/master.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
 https://luuchieu1.vtcplay.vn/hls/TUYENQUANG/tc-p720/index.m3u8?pull=ebf60d3c6d27beaa17dcbbe7d1ef066a19246f5410c139ecd06eaf1780698068
