@@ -2,7 +2,7 @@
 1440p=2560x1440 
 hd=1920x1080 1080p fullhd
 720p=1280x720 720p hd
-576p=1027x576
+576p=1024x576
 576i=720x576
 qhd=960x540 540p qhd
 sd=854x480 480p sd
@@ -3335,6 +3335,13 @@ https://d3006k9ptxe2oq.cloudfront.net/aws-dp/tuyenquangtv/playlist.m3u8
 https://d3006k9ptxe2oq.cloudfront.net/aws-dp/tuyenquangtv/live/tuyenquangtv_720p/chunks.m3u8
 ttv tuyen quang 480p
 https://d3006k9ptxe2oq.cloudfront.net/aws-dp/tuyenquangtv/live/tuyenquangtv_480p/chunks.m3u8
+vtv1 hd
+https://d3006k9ptxe2oq.cloudfront.net/aws-sk/nhahatviet_paid/playlist.m3u8
+https://d3006k9ptxe2oq.cloudfront.net/aws-sk/nhahatviet_paid/live/nhahatviet_1080p/video.m3u8
+vtv1 720p
+https://d3006k9ptxe2oq.cloudfront.net/aws-sk/nhahatviet_paid/live/nhahatviet_720p/video.m3u8
+vtv1 audio
+https://d3006k9ptxe2oq.cloudfront.net/aws-sk/nhahatviet_paid/live/nhahatviet_audio/audio.m3u8
 
 vtvgoliveapp1-aws-plus-tn.vtvdigital.vn
 vtv1 hd
@@ -3532,6 +3539,13 @@ https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/tuyenquangtv/playlist.m3u
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/tuyenquangtv/live/tuyenquangtv_720p/chunks.m3u8
 ttv tuyen quang 480p
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/tuyenquangtv/live/tuyenquangtv_480p/chunks.m3u8
+vtv1 hd
+https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-sk/nhahatviet_paid/playlist.m3u8
+https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-sk/nhahatviet_paid/live/nhahatviet_1080p/video.m3u8
+vtv1 720p
+https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-sk/nhahatviet_paid/live/nhahatviet_720p/video.m3u8
+vtv1 audio
+https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-sk/nhahatviet_paid/live/nhahatviet_audio/audio.m3u8
 
 vtvgolivepre-vtv02.vtvdigital.vn
 vtv1 hd
@@ -9484,7 +9498,7 @@ atv1 an giang 576p
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 thp hai phong 720p
 https://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8
-crtv cao bang 720p
+crtv cao bang 720p d
 https://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8
 tn thai nguyen 720p
 https://luuchieu.truyenhinhso.vn/media/live/C16B4E5A5DB48B8319DCFA3F/index.m3u8
@@ -9494,17 +9508,17 @@ ptv phu tho 720p
 https://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8
 ltv lai chau 720p
 https://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8
-ttv tuyen quang 720p
+ttv tuyen quang 720p d
 https://luuchieu.truyenhinhso.vn/media/live/3F95C34B9C32223E48CFA12D/index.m3u8
-stv son la 720p
+stv son la 720p d
 https://luuchieu.truyenhinhso.vn/media/live/A8341460A6E325278B3B528C/index.m3u8
-qttv quang tri 720p
+qttv quang tri 720p d
 https://luuchieu.truyenhinhso.vn/media/live/07F4162EA25E7311C230CA00/index.m3u8
-thlc lao cai 720p
+thlc lao cai 720p d
 https://luuchieu.truyenhinhso.vn/media/live/42297BC521EC911B8934699E/index.m3u8
-qtv1 quang ninh 720p
+qtv1 quang ninh 720p d
 https://luuchieu.truyenhinhso.vn/media/live/191925E7358B42C31FB0FBAA/index.m3u8
-qtv3 quang ninh 720p
+qtv3 quang ninh 720p d
 https://luuchieu.truyenhinhso.vn/media/live/95A09D0BA8136EF41239218F/index.m3u8
 dnnrtv1 dong nai 720p
 https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8
@@ -9514,9 +9528,9 @@ hanoitv1 720p
 https://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8
 hanoitv2 720p
 https://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8
-ltv1 lam dong 720p
+ltv1 lam dong 720p d
 https://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
-ltv2 lam dong 720p
+ltv2 lam dong 720p d
 https://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
 nbtv ninh binh 720p
 https://luuchieu.truyenhinhso.vn/media/live/D6A82F31D0034F787043EBA9/index.m3u8
@@ -11108,7 +11122,7 @@ http://antm.dynu.net:14285/rtp/232.84.1.12:8046
 
 --mpd station--
 
-livevlisctcdnw.seenow.vn - cdnet-cdn-01.onsports.vn - vtvgolive-onevtv.vtvdigital.vn - vng-live-cdn.seenow.vn - livesct.vtvprime.vn - vtvgolive-vtvcab.vtvdigital.vn - livesctvng.vtvprime.vn - jdvjn4e6mvliv.vcdn.cloud - d37y8dxemvmem0.cloudfront.net
+livevlisctcdnw.seenow.vn - cdnet-cdn-01.onsports.vn - vtvgolive-onevtv.vtvdigital.vn - vng-live-cdn.seenow.vn - livesct.vtvprime.vn - vtvgolive-vtvcab.vtvdigital.vn - livesctvng.vtvprime.vn - jdvjn4e6mvliv.vcdn.cloud - d37y8dxemvmem0.cloudfront.net - livebytsct.vtvprime.vn
 vtv1 hd
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
 vtv2 hd
