@@ -3719,7 +3719,6 @@ https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv480p-h264/index.m
 vtv1 360p
 https://vtvgolive-failover.vtvdigital.vn/hls/vtv/live/vtv1__vtv360p-h264/index.m3u8
 
-
 vtvgolive-sctvdrm.vtvdigital.vn
 vtv1 hd
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master-pre.m3u8
@@ -7665,223 +7664,116 @@ https://qpvn.vn/live/qpvn/360p.m3u8
 1011154949.vnns.net
 vtv1 hd
 https://1011154949.vnns.net/CDN-FPT02/VTV1-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/VTV1-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/VTV1-HD-ABR/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT/VTV1-HD-1080p/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT/VTV1-HD-1080p/chunks.m3u8
 vtv2 hd
 https://1011154949.vnns.net/CDN-FPT02/VTV2-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/VTV2-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT02/VTV2-SD-720p/playlist.m3u8
 vtv3 hd
 https://1011154949.vnns.net/CDN-FPT02/VTV3-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/VTV3-HD-1080p/chunks.m3u8
 vtv5 hd
 https://1011154949.vnns.net/CDN-FPT02/VTV5-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/VTV5-HD-1080p/chunks.m3u8
-htv1 hd
+https://1011154949.vnns.net/CDN-FPT/VTV5-HD-1080p/playlist.m3u8
+vietnam today 576p maybe
+https://1011154949.vnns.net/CDN-FPT/VIETNAMTODAY-SD-720p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/VIETNAMTODAY-SD-720p/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT02/VIETNAMTODAY-SD-720p/playlist.m3u8
+htv1 720p
 https://1011154949.vnns.net/CDN-FPT02/HTV1-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV1-HD-1080p/chunks.m3u8
-htv2 hd
+https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/playlist.m3u8
+htv2 720p
 https://1011154949.vnns.net/CDN-FPT02/HTV2-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV2-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV2-HD-ABR/playlist.m3u8
 htv3 720p
 https://1011154949.vnns.net/CDN-FPT02/HTV3-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV3-SD-720p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV3-SD-ABR/playlist.m3u8
+htv4 hd
+https://1011154949.vnns.net/CDN-FPT02/HTV4-SD-720p/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8
+htv5
+https://1011154949.vnns.net/CDN-FPT02/HTV5-HD-1080p/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/playlist.m3u8
 htv7 hd
 https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV7-HD-ABR/playlist.m3u8
 htv9 hd
 https://1011154949.vnns.net/CDN-FPT02/HTV9-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV9-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV9-HD-ABR/playlist.m3u8
 htv the thao hd
 https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/chunks.m3u8
-htvc ca nhac hd
-https://1011154949.vnns.net/CDN-FPT02/HTVC-CANHAC-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-CANHAC-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTV-THETHAO-HD-1080p/playlist.m3u8
 htvc du lich cuoc song hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-DULICH-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-DULICH-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-DULICH-HD-1080p/playlist.m3u8
 htvc gia dinh hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-GIADINH-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-GIADINH-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-GIADINH-HD-1080p/playlist.m3u8
 htvc phim hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-PHIM-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-PHIM-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-PHIM-HD-1080p/playlist.m3u8
 htvc phu nu hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-PHUNU-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-PHUNU-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-PHUNU-HD-1080p/playlist.m3u8
 htvc thuan viet hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-THUANVIET-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-THUANVIET-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-THUANVIET-HD-1080p/playlist.m3u8
 htvc plus hd
 https://1011154949.vnns.net/CDN-FPT02/HTVC-PLUS-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HTVC-PLUS-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/HTVC-PLUS-HD-1080p/playlist.m3u8
+testcard 576p maybe
+https://1011154949.vnns.net/CDN-FPT02/BONGDATV-HD-1080p/playlist.m3u8
+https://1011154949.vnns.net/CDN-FPT02/THETHAOTV-HD-1080p/playlist.m3u8
 thvl1 hd
 https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/THVL1-HD-ABR/playlist.m3u8
 thvl2 hd
 https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/chunks.m3u8
-tn tay ninh 720p
+https://1011154949.vnns.net/CDN-FPT/THVL2-HD-ABR/playlist.m3u8
+tn tay ninh 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/LONGAN-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/LONGAN-SD-720p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/LONGAN-SD-ABR/playlist.m3u8
 ctv ca mau hd
 https://1011154949.vnns.net/CDN-FPT02/CAMAU-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/CAMAU-HD-1080p/chunks.m3u8
-on football 720p
-https://1011154949.vnns.net/CDN-FPT02/BONGDATV-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/BONGDATV-HD-1080p/chunks.m3u8
-on sport 720p
-https://1011154949.vnns.net/CDN-FPT02/THETHAOTV-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/THETHAOTV-HD-1080p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/CAMAU-HD-ABR/playlist.m3u8
 dnnrtv1 dong nai 720p
 https://1011154949.vnns.net/CDN-FPT02/DONGNAI1-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/DONGNAI1-SD-720p/chunks.m3u8
-dnnrtv2 dong nai 720p
+dnnrtv1 dong nai chat luong phim set
+https://1011154949.vnns.net/CDN-FPT02/KIENGIANG-HD-1080p/playlist.m3u8
+dnnrtv2 dong nai 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/DONGNAI2-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/DONGNAI2-SD-720p/chunks.m3u8
-can tho 1 720p
+can tho 1 hd
 https://1011154949.vnns.net/CDN-FPT02/CANTHO-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/CANTHO-SD-720p/chunks.m3u8
-atv1 an giang 720p
+atv1 an giang 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/ANGIANG-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/ANGIANG-SD-720p/chunks.m3u8
-thdt1 dong thap 720p
+babikieumypt 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/DONGTHAP-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/DONGTHAP-SD-720p/chunks.m3u8
-thtg tien giang 720p
+thtg tien giang 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/TIENGIANG-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/TIENGIANG-SD-720p/chunks.m3u8
-ltv2 lam dong 720p
+ltv2 lam dong 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/chunks.m3u8
-can tho 3 720p
+can tho 3 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/SOCTRANG-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/SOCTRANG-SD-720p/chunks.m3u8
-dnrt1 da nang 1 720p
+dnrt1 da nang 1 576p maybe
 https://1011154949.vnns.net/CDN-FPT02/DANANG1-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/DANANG1-SD-720p/chunks.m3u8
-thp3 hai phong 720p
+dnrt2 da nang 2 hd
+https://1011154949.vnns.net/CDN-FPT02/DANANG2-SD-720p/playlist.m3u8
+thp3 hai phong hd
 https://1011154949.vnns.net/CDN-FPT02/HAIPHONG-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HAIPHONG-SD-720p/chunks.m3u8
 drt dak lak hd
 https://1011154949.vnns.net/CDN-FPT02/DAKLAK-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/DAKLAK-SD-720p/chunks.m3u8
 ktv khanh hoa hd
 https://1011154949.vnns.net/CDN-FPT02/KHANHHOA-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/KHANHHOA-SD-720p/chunks.m3u8
 bhttv ha tinh hd
 https://1011154949.vnns.net/CDN-FPT02/HATINH-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/HATINH-SD-720p/chunks.m3u8
+ltv1 lam dong 576p maybe
+https://1011154949.vnns.net/CDN-FPT02/LAMDONG-SD-720p/playlist.m3u8
 qpvn 720p
 https://1011154949.vnns.net/CDN-FPT02/QPTV-SD-720p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/QPTV-SD-720p/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/QPTV-SD-ABR/playlist.m3u8
 antv hd
 https://1011154949.vnns.net/CDN-FPT02/ANTV-HD-1080p/playlist.m3u8
-https://1011154949.vnns.net/CDN-FPT02/ANTV-HD-1080p/chunks.m3u8
-htv1 720p
-https://1011154949.vnns.net/htvc/htv1.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv1.720p.nimble.adm.tms/chunks.m3u8
-htv2 720p
-https://1011154949.vnns.net/htvc/htv2.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv2.720p.nimble.adm.tms/chunks.m3u8
-htv3 720p
-https://1011154949.vnns.net/htvc/htv3.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv3.720p.nimble.adm.tms/chunks.m3u8
-htv4 720p
-https://1011154949.vnns.net/htvc/htv4.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv4.720p.nimble.adm.tms/chunks.m3u8
-htv5 hd
-https://1011154949.vnns.net/htvc/htv5.1080p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv5.1080p.nimble.adm.tms/chunks.m3u8
-htv7 hd
-https://1011154949.vnns.net/htvc/htv7.1080p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv7.1080p.nimble.adm.tms/chunks.m3u8
-htv9 hd
-https://1011154949.vnns.net/htvc/htv9.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htv9.720p.nimble.adm.tms/chunks.m3u8
-htv the thao hd
-https://1011154949.vnns.net/htvc/htvthethao.1080p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvthethao.1080p.nimble.adm.tms/chunks.m3u8
-htvc gia dinh 720p
-https://1011154949.vnns.net/htvc/htvcgiadinh.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvcgiadinh.adm.720p.tms/chunks.m3u8
-htvc phu nu 720p
-https://1011154949.vnns.net/htvc/htvcphunu.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvcphunu.adm.720p.tms/chunks.m3u8
-htvc plus 720p
-https://1011154949.vnns.net/htvc/htvcplus.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvcplus.adm.720p.tms/chunks.m3u8
-htvc phim 720p
-https://1011154949.vnns.net/htvc/htvcphim.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvcphim.adm.720p.tms/chunks.m3u8
-htvc du lich va cuoc song
-https://1011154949.vnns.net/htvc/htvcdulich.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvcdulich.adm.720p.tms/chunks.m3u8
-htvc ca nhạc 720p
-https://1011154949.vnns.net/htvc/htvccanhac.adm.720p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/htvccanhac.adm.720p.tms/chunks.m3u8
-thvl1 720p
-https://1011154949.vnns.net/htvc/thvl1hd.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/thvl1hd.720p.nimble.adm.tms/chunks.m3u8
-thvl2 720p
-https://1011154949.vnns.net/htvc/thvl2hd.720p.nimble.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/thvl2hd.720p.nimble.adm.tms/chunks.m3u8
-can tho 1 720p
-https://1011154949.vnns.net/htvc/cantho.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/cantho.720p.adm.tms/chunks.m3u8
-tn tay ninh 720p
-https://1011154949.vnns.net/htvc/longan.480p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/longan.480p.adm.tms/chunks.m3u8
-drt dak lak 720p
-https://1011154949.vnns.net/htvc/daklak.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/daklak.720p.adm.tms/chunks.m3u8
-dnrt1 da nang 720p
-https://1011154949.vnns.net/htvc/danang1sd.720.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/danang1sd.720.adm.tms/chunks.m3u8
-dnrt2 da nang 720p
-https://1011154949.vnns.net/htvc/danang2sd.720.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/danang2sd.720.adm.tms/chunks.m3u8
-ktv khanh hoa 720p
-https://1011154949.vnns.net/htvc/khanhhoa.480p.nb.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/khanhhoa.480p.nb.adm.tms/chunks.m3u8
-bhttv ha tinh 720p
-https://1011154949.vnns.net/htvc/hatinh.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/hatinh.720p.adm.tms/chunks.m3u8
-atv1 an giang 720p
-https://1011154949.vnns.net/htvc/angiang.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/angiang.720p.adm.tms/chunks.m3u8
-ctv ca mau 720p
-https://1011154949.vnns.net/htvc/camau.720p.nb.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/camau.720p.nb.adm.tms/chunks.m3u8
-babikieumypt 720p
-https://1011154949.vnns.net/htvc/dongthapsd.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/dongthapsd.720p.adm.tms/chucks.m3u8
-dnnrtv1 dong nai 720p
-https://1011154949.vnns.net/htvc/kiengiang.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/kiengiang.720p.adm.tms/chunks.m3u8
-dnnrtv2 dong nai 480p
-https://1011154949.vnns.net/htvc/dongnai2.adm.480p.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/dongnai2.adm.480p.tms/chunks.m3u8
-ltv1 lam dong 720p
-https://1011154949.vnns.net/htvc/lamdong.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/lamdong.720p.adm.tms/chunks.m3u8
-thp3 hai phong 720p
-https://1011154949.vnns.net/htvc/haiphongsd.720p.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/haiphongsd.720p.adm.tms/chunks.m3u8
-voh 99,9 mhz
-https://1011154949.vnns.net/htvc/VOH-FM99.9.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/VOH-FM99.9.adm.tms/chunks.m3u8
-voh 95,6 mhz
-https://1011154949.vnns.net/htvc/VOH-FM95.6.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/VOH-FM95.6.adm.tms/chunks.m3u8
-voh 92,5 mhz
-https://1011154949.vnns.net/htvc/VOH-FM92.5.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/VOH-FM92.5.adm.tms/chunks.m3u8
-voh 87,7 mhz
-https://1011154949.vnns.net/htvc/VOH-FM87.7.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/VOH-FM87.7.adm.tms/chunks.m3u8
-voh 610 khz
-https://1011154949.vnns.net/htvc/VOH-AM610.adm.tms/playlist.m3u8
-https://1011154949.vnns.net/htvc/VOH-AM610.adm.tms/chunks.m3u8
+https://1011154949.vnns.net/CDN-FPT/ANTV-SD-ABR/playlist.m3u8
 
 vtcplay.vn
 vtv1 720p
