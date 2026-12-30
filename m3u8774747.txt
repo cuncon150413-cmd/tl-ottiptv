@@ -2300,40 +2300,6 @@ phat thanh phu tho
 https://cdn.baoquangninh.vn/live/285fefa087a85b14ba3b213abc1f8681950/chunklist.m3u8
 https://cdn.baoquangninh.vn/live/285fefa087a85b14ba3b213abc1f8681950/playlist.m3u8
 
-118.107.85.4:1935
-dnnrtv1 dong nai 480p
-http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist_1384000.m3u8
-http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
-dnnrtv1 dong nai 360p
-http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist_b584000.m3u8
-ltv1 lam dong 480p
-http://118.107.85.4:1935/live/smil:LTV.smil/chunklist_b1384000.m3u8
-http://118.107.85.4:1935/live/smil:LTV.smil/chunklist.m3u8
-ltv1 lam dong 360p
-http://118.107.85.4:1935/live/smil:LTV.smil/chunklist_b584000.m3u8
-crtv cao bang 480p
-http://118.107.85.4:1935/live/smil:CRTV.smil/chunklist_b1384000.m3u8
-http://118.107.85.4:1935/live/smil:CRTV.smil/chunklist.m3u8
-crtv cao bang 360p
-http://118.107.85.4:1935/live/smil:CRTV.smil/chunklist_b584000.m3u8
-
-stream.thingnet.vn
-dnnrtv1 dong nai sd
-https://stream.thingnet.vn/live/smil:DNTV1.smil/chunklist_b1384000.m3u8
-https://stream.thingnet.vn/live/smil:DNTV1.smil/chunklist.m3u8
-dnnrtv1 dong nai 360p
-https://stream.thingnet.vn/live/smil:DNTV1.smil/chunklist_b584000.m3u8
-ltv1 lam dong 480p
-https://stream.thingnet.vn/live/smil:LTV.smil/chunklist_b1384000.m3u8
-https://stream.thingnet.vn/live/smil:LTV.smil/chunklist.m3u8
-ltv1 lam dong 360p
-https://stream.thingnet.vn/live/smil:LTV.smil/chunklist_b584000.m3u8
-crtv cao bang 480p
-https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist_b1384000.m3u8
-https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
-crtv cao bang 360p
-https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist_b584000.m3u8
-
 125hvt.ddns.net:21585
 vtv2 576p
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
@@ -2380,7 +2346,7 @@ thvl1 576p
 http://live247.freem3u.xyz:21585/thvl1/playlist.m3u8
 http://live247.freem3u.xyz:21585/thvl1/tracks-v1a1/mono.m3u8
 
-live.tvon.vn
+live.tvon.vn - mẫu
 vtv1 hd
 https://live.tvon.vn/g2/vtv1/master.m3u8
 https://live.tvon.vn/g5/vtv1/master.m3u8
@@ -8294,84 +8260,6 @@ ttv tuyen quang 720p
 https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tuyen-quang/KenhCoBan.m3u8
 
 tv.vietanhtv.top
-viet nam 360 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=viet-nam-360
-the thao 247 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=the-thao-24-7
-phim viet 247 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=man-anh-viet
-vu tru hai hd
-https://tv.vietanhtv.top/sctv/tv.php?id=cuoi-lien-luc-dia
-vtv1 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=vtv1-hd-72574f3e
-vtv5 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=vtv5-truyen-hinh-dan-toc
-vietnam today hd
-https://tv.vietanhtv.top/sctv/tv.php?id=kenh-truyen-hinh-doi-ngoai-quoc-gia-vietnam-today
-antv hd
-https://tv.vietanhtv.top/sctv/tv.php?id=antv-1debf072
-qpvn hd
-https://tv.vietanhtv.top/sctv/tv.php?id=qpvn-fea05134
-sctv1 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
-sctv2 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv2-57c3884d
-sctv3 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv3-hd-cf3adaca
-sctv4 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv4-ae779f7e
-sctv5 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
-sctv6 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv6-202e4566
-sctv7 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv7-ef7e259a
-sctv8 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv8-c12d138b
-sctv9 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv9-cdd19ab2
-sctv10 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv10-0faf313b
-sctv11 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv11-1d565c47
-sctv12 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv12-b0d6c023
-sctv13 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv13-67f88fcb
-sctv14 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv14-789c9f45
-sctv16 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv16-dd1535e8
-sctv18 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv18-398b0b4e
-sctv19 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv19-bf00bd02
-sctv21 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-21-57de221a
-sctv phim tong hop hd
-https://tv.vietanhtv.top/sctv/tv.php?id=sctv-phim-tong-hop-e6d2df88
-on kids hd
-https://tv.vietanhtv.top/sctv/tv.php?id=vtvcab-on-kids
-htv7 720p
-https://tv.vietanhtv.top/sctv/tv.php?id=htv7-96634500
-htv9 hd
-https://tv.vietanhtv.top/sctv/tv.php?id=htv9-c6c29fcd
-thdt1 dong thap hd
-https://tv.vietanhtv.top/sctv/tv.php?id=th-dong-thap-1-8f098772
-thdt2 dong thap 720p
-https://tv.vietanhtv.top/sctv/tv.php?id=truyen-hinh-dong-thap-2-mien-tay-thdt2
-drt dak lak 720p
-https://tv.vietanhtv.top/sctv/tv.php?id=dai-phat-thanh-va-truyen-hinh-dak-lak
-ltv3 lam dong 720p
-https://tv.vietanhtv.top/sctv/tv.php?id=bao-va-pt-th-lam-dong-ltv3
-ltv2 lam dong 576p
-https://tv.vietanhtv.top/sctv/tv.php?id=dai-pt-th-binh-thuan
-ctv ca mau 576p
-https://tv.vietanhtv.top/sctv/tv.php?id=dai-pt-th-ca-mau
-can tho 2 576p
-https://tv.vietanhtv.top/sctv/tv.php?id=th-hau-giang-ac0ec36d
-atv2 an giang 576p
-https://tv.vietanhtv.top/sctv/tv.php?id=th-an-giang-e2b64bbf
 vtv1 hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=vtv1-hd
 vtv5 hd
